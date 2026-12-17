@@ -4,35 +4,9 @@ Complete **[server/deployment.md](../server/deployment.md)** first so you have y
 
 ---
 
-## A. Point the API Rewrite to Your Backend
+## A. Import & Deploy on Vercel (Zero File Edits Needed)
 
-1. Open `client/vercel.json` and replace `YOUR-API-DOMAIN` with your live API host (no trailing slash):
-   ```json
-   {
-     "$schema": "https://openapi.vercel.sh/vercel.json",
-     "rewrites": [
-       {
-         "source": "/api/:path*",
-         "destination": "https://YOUR-API-DOMAIN/api/:path*"
-       },
-       {
-         "source": "/(.*)",
-         "destination": "/index.html"
-       }
-     ]
-   }
-   ```
-2. Keep the `/api/:path*` rewrite **first** so API calls reach your backend while deep-link page reloads (`/shop`, `/product/...`, `/admin`) serve `index.html`.
-3. Commit and push to GitHub:
-   ```sh
-   git add client/vercel.json
-   git commit -m "Configure production API rewrite"
-   git push
-   ```
-
----
-
-## B. Import & Deploy on Vercel
+`client/vercel.json` automatically routes `/api/*` through `client/api/proxy.ts`, which reads your backend URL from Vercel's `API_ORIGIN` environment variable.
 
 1. Sign in at [Vercel](https://vercel.com/) with GitHub and click **Add New → Project**.
 2. Import `AzeuMark/melora-beauty`.
@@ -42,14 +16,13 @@ Complete **[server/deployment.md](../server/deployment.md)** first so you have y
    - **Install Command**: `npm ci`
    - **Build Command**: `npm run build`
    - **Output Directory**: `dist`
-4. Add 1 Environment Variable:
+4. Add these **2 Environment Variables** in Vercel:
    - `VITE_API_BASE` = `/api`
+   - `API_ORIGIN` = `https://YOUR-API-DOMAIN` *(your Render or Railway URL, **no trailing slash**)*
    *(Do not add `MONGODB_URI`, `SESSION_SECRET`, or admin credentials to Vercel.)*
 5. Click **Deploy** and copy your production URL (e.g., `https://melora-beauty.vercel.app`, without a trailing slash).
 
----
-
-## C. Sync `CLIENT_ORIGIN` on Your Backend
+## B. Sync `CLIENT_ORIGIN` on Your Backend
 
 1. Return to Render or Railway → **Environment Variables**.
 2. Set `CLIENT_ORIGIN` to your exact Vercel URL (`https://melora-beauty.vercel.app`).

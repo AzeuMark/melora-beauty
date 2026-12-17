@@ -63,40 +63,27 @@ Same exact settings as above:
 
 ---
 
-## Step 3: Deploy the Frontend Storefront on Vercel (4 mins)
+## Step 3: Deploy the Frontend Storefront on Vercel (2 mins)
 
-1. Open [client/vercel.json](./client/vercel.json) and replace `YOUR-API-DOMAIN` with your real Render or Railway hostname (without a trailing slash):
-   ```json
-   {
-     "$schema": "https://openapi.vercel.sh/vercel.json",
-     "rewrites": [
-       {
-         "source": "/api/:path*",
-         "destination": "https://melora-beauty-api.onrender.com/api/:path*"
-       },
-       {
-         "source": "/(.*)",
-         "destination": "/index.html"
-       }
-     ]
-   }
-   ```
-2. Commit and push that 1-line change to GitHub:
-   ```sh
-   git add client/vercel.json
-   git commit -m "Point Vercel API rewrite to production API"
-   git push
-   ```
-3. Sign in at [Vercel](https://vercel.com/) with GitHub → click **Add New → Project** → import `AzeuMark/melora-beauty`.
-4. Configure the project:
+> No code or `vercel.json` edits needed! The included [client/api/proxy.ts](./client/api/proxy.ts) reads `API_ORIGIN` directly from your Vercel Environment Variables.
+
+1. Sign in at [Vercel](https://vercel.com/) with GitHub → click **Add New → Project** → import `AzeuMark/melora-beauty`.
+2. Configure the project:
    - **Root Directory**: `client` *(click Edit and choose `client`)*
    - **Framework Preset**: `Vite`
    - **Build Command**: `npm run build`
    - **Output Directory**: `dist`
-5. Add 1 Environment Variable:
-   - `VITE_API_BASE` = `/api`
-6. Click **Deploy** and copy your live Vercel URL (e.g., `https://melora-beauty.vercel.app`, **no trailing slash**).
-7. **Final Link**: Go back to Render/Railway → **Environment Variables** → update `CLIENT_ORIGIN` to your exact Vercel URL (`https://melora-beauty.vercel.app`) and let the API restart.
+3. Add these **2 Environment Variables** in Vercel:
+
+| Variable | Value |
+| --- | --- |
+| `VITE_API_BASE` | `/api` |
+| `API_ORIGIN` | Your live Render or Railway URL (e.g. `https://melora-beauty-api.onrender.com`, **no trailing slash**) |
+
+4. Click **Deploy** and copy your live Vercel URL (e.g., `https://melora-beauty.vercel.app`, **no trailing slash**).
+5. **Final Link**: Go back to Render/Railway → **Environment Variables** → update `CLIENT_ORIGIN` to your exact Vercel URL (`https://melora-beauty.vercel.app`) and let the API restart.
+
+> Whenever your backend URL changes later, just update `API_ORIGIN` in the Vercel Dashboard and click **Redeploy** — no git commit needed!
 
 ---
 
