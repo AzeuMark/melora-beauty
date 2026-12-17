@@ -58,7 +58,8 @@ node -e "console.log(require('node:crypto').randomBytes(32).toString('hex'))"
 1. Open `https://YOUR-API-DOMAIN/api/health` → expect `{"ok":true,"db":"ready"}`.
 2. Open `https://YOUR-API-DOMAIN/api/products?limit=1` → expect `meta.total: 24`.
 3. Remove `ADMIN_EMAIL` and `ADMIN_PASSWORD` from the hosting dashboard and set `SEED_ON_START=false`.
-4. Continue with **[client/deployment.md](../client/deployment.md)** to publish the storefront on Vercel, then come back to set `CLIENT_ORIGIN` to your live Vercel URL.
+4. *(Optional — Keep Render Free Awake)*: Add a free HTTP(s) monitor on [UptimeRobot](https://uptimerobot.com/) pinging `https://YOUR-API-DOMAIN/api/health` every **5–10 minutes** so Render Free stays warm without 15-minute idle sleep.
+5. Continue with **[client/deployment.md](../client/deployment.md)** to publish the storefront on Vercel, then come back to set `CLIENT_ORIGIN` to your live Vercel URL.
 
 ---
 

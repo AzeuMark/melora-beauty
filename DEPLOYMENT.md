@@ -51,6 +51,7 @@ Deploy the entire full-stack app online in **under 15 minutes** using free tiers
 5. Copy your API URL (e.g. `https://melora-beauty-api.onrender.com`) and verify:
    - Open `https://YOUR-API-DOMAIN/api/health` → should return `{"ok":true,"db":"ready"}`.
 6. *(Recommended after first boot)*: Remove `ADMIN_EMAIL` and `ADMIN_PASSWORD`, and set `SEED_ON_START=false` (your admin account & seeded data remain safely stored in Atlas).
+7. *(Optional — Keep Render Free Awake 24/7)*: Sign in at [UptimeRobot](https://uptimerobot.com/) (Free) → click **+ New Monitor** → choose **HTTP(s)** → set URL to `https://YOUR-API-DOMAIN/api/health` → set interval to **5 or 10 minutes** → **Create Monitor**. This prevents Render Free's 15-minute idle sleep.
 
 ### Option B: Railway
 
