@@ -31,20 +31,40 @@ export function getSessionScopeHash(req: Request): string {
 }
 
 function getAllowedOrigins(env: AppEnv): Set<string> {
-  const allowed = new Set<string>([env.CLIENT_ORIGIN]);
+  const allowed = new Set<string>();
+  for (const part of env.CLIENT_ORIGIN.split(',')) {
+    const cleaned = part.trim().replace(/\/+$/, '');
+    if (cleaned) allowed.add(cleaned);
+  }
   if (env.NODE_ENV !== 'production') {
-    try {
-      const url = new URL(env.CLIENT_ORIGIN);
-      if (url.hostname === 'localhost') {
-        allowed.add(`${url.protocol}//127.0.0.1${url.port ? `:${url.port}` : ''}`);
-      } else if (url.hostname === '127.0.0.1') {
-        allowed.add(`${url.protocol}//localhost${url.port ? `:${url.port}` : ''}`);
+    for (const entry of Array.from(allowed)) {
+      try {
+        const url = new URL(entry);
+        if (url.hostname === 'localhost') {
+          allowed.add(`${url.protocol}//127.0.0.1${url.port ? `:${url.port}` : ''}`);
+        } else if (url.hostname === '127.0.0.1') {
+          allowed.add(`${url.protocol}//localhost${url.port ? `:${url.port}` : ''}`);
+        }
+      } catch {
+        // ignore invalid origin parsing
       }
-    } catch {
-      // ignore invalid origin parsing
     }
   }
   return allowed;
+}
+
+function extractRequestOrigin(req: Request): string | null {
+  const rawOrigin = req.headers.origin;
+  if (rawOrigin) return rawOrigin.replace(/\/+$/, '');
+  const rawReferer = req.headers.referer;
+  if (rawReferer) {
+    try {
+      return new URL(rawReferer).origin.replace(/\/+$/, '');
+    } catch {
+      return null;
+    }
+  }
+  return null;
 }
 
 function safeCompare(a: string, b: string): boolean {
@@ -64,8 +84,8 @@ export function createCsrfMiddleware(env: AppEnv) {
 
     res.setHeader('Cache-Control', 'no-store');
 
-    const origin = req.headers.origin;
-    if (!origin || !allowedOrigins.has(origin.replace(/\/+$/, ''))) {
+    const origin = extractRequestOrigin(req);
+    if (!origin || !allowedOrigins.has(origin)) {
       return next(new AppError(403, 'INVALID_CSRF', 'Origin check failed. Reload the page and try again.'));
     }
 

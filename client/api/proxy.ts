@@ -56,6 +56,17 @@ export default async function handler(req: IncomingMessage, res: ServerResponse)
     forwardHeaders.set(key, Array.isArray(value) ? value.join(', ') : value);
   }
 
+  // Ensure Origin header is always forwarded accurately to Express CSRF guard
+  if (!forwardHeaders.has('origin')) {
+    const forwardedHost = req.headers['x-forwarded-host'] || req.headers.host;
+    const proto = req.headers['x-forwarded-proto'] || 'https';
+    if (forwardedHost) {
+      const hostStr = Array.isArray(forwardedHost) ? forwardedHost[0] : forwardedHost;
+      const protoStr = Array.isArray(proto) ? proto[0] : proto;
+      forwardHeaders.set('origin', `${protoStr}://${hostStr}`);
+    }
+  }
+
   const method = (req.method || 'GET').toUpperCase();
   const hasBody = method !== 'GET' && method !== 'HEAD';
   const body = hasBody ? await readRawBody(req) : undefined;
