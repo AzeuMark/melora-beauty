@@ -1,0 +1,776 @@
+[
+  {
+    "slug": "rose-letter-lipstick",
+    "name": "Rose Letter Lipstick",
+    "brand": "MÉLORA Beauty",
+    "category": "lips",
+    "kind": "Lipstick",
+    "size": "3.5 g",
+    "finish": "Satin",
+    "description": "Trace the cupid’s bow with the tip, then turn the bullet on its side for a soft wash of rose.",
+    "priceCentavos": 39500,
+    "images": [
+      "/images/products/p01.jpg",
+      "/images/showcase/pigment.jpg"
+    ],
+    "alt": "Rose lipstick beside its dark case",
+    "variants": [
+      {
+        "sku": "MB01-01",
+        "label": "Tea Rose",
+        "hex": "#b66865",
+        "stock": 11
+      },
+      {
+        "sku": "MB01-02",
+        "label": "Fig",
+        "hex": "#93414d",
+        "stock": 12
+      },
+      {
+        "sku": "MB01-03",
+        "label": "Cocoa",
+        "hex": "#7a4235",
+        "stock": 13
+      }
+    ],
+    "featured": true,
+    "active": true
+  },
+  {
+    "slug": "after-hours-lipstick",
+    "name": "After Hours Lipstick",
+    "brand": "MÉLORA Beauty",
+    "category": "lips",
+    "kind": "Lipstick",
+    "size": "3 g",
+    "finish": "Velvet",
+    "description": "A deeper red for an evening look. Blot once for a muted edge or add a second pass for definition.",
+    "priceCentavos": 42500,
+    "images": [
+      "/images/products/p02.jpg",
+      "/images/showcase/pigment.jpg"
+    ],
+    "alt": "Open dark red lipstick on a neutral surface",
+    "variants": [
+      {
+        "sku": "MB02-01",
+        "label": "Merlot",
+        "hex": "#842639",
+        "stock": 12
+      },
+      {
+        "sku": "MB02-02",
+        "label": "Dahlia",
+        "hex": "#ab3546",
+        "stock": 0
+      }
+    ],
+    "featured": false,
+    "active": true
+  },
+  {
+    "slug": "petal-ink-lip-tint",
+    "name": "Petal Ink Lip Tint",
+    "brand": "MÉLORA Beauty",
+    "category": "lips",
+    "kind": "Lip tint",
+    "size": "5 ml",
+    "finish": "Sheer",
+    "description": "Dot the tint at the center of the lips and tap outward for a soft gradient.",
+    "priceCentavos": 28500,
+    "images": [
+      "/images/products/p03.jpg",
+      "/images/showcase/pigment.jpg"
+    ],
+    "alt": "Berry tint and applicator on pink",
+    "variants": [
+      {
+        "sku": "MB03-01",
+        "label": "Cherry",
+        "hex": "#b93147",
+        "stock": 13
+      },
+      {
+        "sku": "MB03-02",
+        "label": "Guava",
+        "hex": "#d56a73",
+        "stock": 16
+      },
+      {
+        "sku": "MB03-03",
+        "label": "Mulberry",
+        "hex": "#8c3656",
+        "stock": 19
+      }
+    ],
+    "featured": true,
+    "active": true
+  },
+  {
+    "slug": "peptide-lip-tint",
+    "name": "Peptide Lip Tint",
+    "brand": "rhode",
+    "category": "lips",
+    "kind": "Lip tint",
+    "size": "Full size",
+    "finish": "Glossy",
+    "description": "Compare sheer pink with rose taupe in the shade picker. Try either over a neutral lip pencil.",
+    "priceCentavos": 99500,
+    "images": [
+      "/images/products/p04.jpg",
+      "/images/showcase/pigment.jpg"
+    ],
+    "alt": "Rose lip color and a matching swatch",
+    "variants": [
+      {
+        "sku": "MB04-01",
+        "label": "Ribbon",
+        "hex": "#e5a3a1",
+        "stock": 14
+      },
+      {
+        "sku": "MB04-02",
+        "label": "Toast",
+        "hex": "#ab7466",
+        "stock": 18
+      }
+    ],
+    "featured": false,
+    "active": true
+  },
+  {
+    "slug": "sunday-syrup-gloss",
+    "name": "Sunday Syrup Gloss",
+    "brand": "MÉLORA Beauty",
+    "category": "lips",
+    "kind": "Lip gloss",
+    "size": "6 ml",
+    "finish": "Glassy",
+    "description": "A translucent layer of peach or pink. Sweep just over the center for a spot of shine.",
+    "priceCentavos": 32500,
+    "images": [
+      "/images/products/p05.jpg",
+      "/images/showcase/pigment.jpg"
+    ],
+    "alt": "Two gloss colors with applicators",
+    "variants": [
+      {
+        "sku": "MB05-01",
+        "label": "Apricot",
+        "hex": "#e99c85",
+        "stock": 15
+      },
+      {
+        "sku": "MB05-02",
+        "label": "Peony",
+        "hex": "#dc8090",
+        "stock": 20
+      }
+    ],
+    "featured": false,
+    "active": true
+  },
+  {
+    "slug": "mirror-lake-gloss",
+    "name": "Mirror Lake Gloss",
+    "brand": "MÉLORA Beauty",
+    "category": "lips",
+    "kind": "Lip gloss",
+    "size": "5 ml",
+    "finish": "High shine",
+    "description": "Keep the rest of the face simple and choose a barely tinted top coat for the lips.",
+    "priceCentavos": 29900,
+    "images": [
+      "/images/products/p06.jpg",
+      "/images/showcase/pigment.jpg"
+    ],
+    "alt": "Pale gloss with gold cap on pink",
+    "variants": [
+      {
+        "sku": "MB06-01",
+        "label": "Crystal",
+        "hex": "#f6ded6",
+        "stock": 16
+      },
+      {
+        "sku": "MB06-02",
+        "label": "Shell",
+        "hex": "#eeb7ad",
+        "stock": 22
+      }
+    ],
+    "featured": false,
+    "active": true
+  },
+  {
+    "slug": "second-light-foundation",
+    "name": "Second Light Foundation",
+    "brand": "MÉLORA Beauty",
+    "category": "face",
+    "kind": "Foundation",
+    "size": "30 ml",
+    "finish": "Natural",
+    "description": "Start with a small pump and blend from the center of the face for light, even-looking color.",
+    "priceCentavos": 69500,
+    "images": [
+      "/images/products/p07.jpg",
+      "/images/showcase/cream.jpg"
+    ],
+    "alt": "Pump bottle of liquid foundation",
+    "variants": [
+      {
+        "sku": "MB07-01",
+        "label": "Pearl",
+        "hex": "#f4d5bc",
+        "stock": 17
+      },
+      {
+        "sku": "MB07-02",
+        "label": "Sand",
+        "hex": "#dba17d",
+        "stock": 24
+      },
+      {
+        "sku": "MB07-03",
+        "label": "Amber",
+        "hex": "#b67953",
+        "stock": 16
+      },
+      {
+        "sku": "MB07-04",
+        "label": "Mocha",
+        "hex": "#774635",
+        "stock": 23
+      }
+    ],
+    "featured": true,
+    "active": true
+  },
+  {
+    "slug": "studio-veil-foundation",
+    "name": "Studio Veil Foundation",
+    "brand": "MÉLORA Beauty",
+    "category": "face",
+    "kind": "Foundation",
+    "size": "30 ml",
+    "finish": "Soft matte",
+    "description": "Use a dense brush to press a thin layer onto the T-zone. Build only where you want extra coverage.",
+    "priceCentavos": 74500,
+    "images": [
+      "/images/products/p08.jpg",
+      "/images/showcase/cream.jpg"
+    ],
+    "alt": "Foundation with a brush and cosmetic swatches",
+    "variants": [
+      {
+        "sku": "MB08-01",
+        "label": "Linen",
+        "hex": "#edc9a9",
+        "stock": 18
+      },
+      {
+        "sku": "MB08-02",
+        "label": "Honey",
+        "hex": "#c98e60",
+        "stock": 11
+      },
+      {
+        "sku": "MB08-03",
+        "label": "Chestnut",
+        "hex": "#985938",
+        "stock": 19
+      },
+      {
+        "sku": "MB08-04",
+        "label": "Umber",
+        "hex": "#613625",
+        "stock": 12
+      }
+    ],
+    "featured": false,
+    "active": true
+  },
+  {
+    "slug": "detail-wand-concealer",
+    "name": "Detail Wand Concealer",
+    "brand": "MÉLORA Beauty",
+    "category": "face",
+    "kind": "Concealer",
+    "size": "6 ml",
+    "finish": "Natural",
+    "description": "Use the tip for small areas and the flat side for a wider sweep. Blend the edges with a fingertip.",
+    "priceCentavos": 37500,
+    "images": [
+      "/images/products/p09.jpg",
+      "/images/showcase/cream.jpg"
+    ],
+    "alt": "Small tubes of complexion color",
+    "variants": [
+      {
+        "sku": "MB09-01",
+        "label": "Oat",
+        "hex": "#f0cfb0",
+        "stock": 19
+      },
+      {
+        "sku": "MB09-02",
+        "label": "Beige",
+        "hex": "#ce996f",
+        "stock": 13
+      },
+      {
+        "sku": "MB09-03",
+        "label": "Cacao",
+        "hex": "#8f533b",
+        "stock": 22
+      }
+    ],
+    "featured": false,
+    "active": true
+  },
+  {
+    "slug": "pocket-edit-concealer",
+    "name": "Pocket Edit Concealer",
+    "brand": "MÉLORA Beauty",
+    "category": "face",
+    "kind": "Concealer",
+    "size": "3 g",
+    "finish": "Cream",
+    "description": "A twist-up stick for precise touch-ups. Pat a thin layer onto the areas you want to cover.",
+    "priceCentavos": 34500,
+    "images": [
+      "/images/products/p10.jpg",
+      "/images/showcase/cream.jpg"
+    ],
+    "alt": "Cream complexion stick in a black tube",
+    "variants": [
+      {
+        "sku": "MB10-01",
+        "label": "Ivory",
+        "hex": "#f2d1b0",
+        "stock": 20
+      },
+      {
+        "sku": "MB10-02",
+        "label": "Caramel",
+        "hex": "#bf8256",
+        "stock": 15
+      },
+      {
+        "sku": "MB10-03",
+        "label": "Truffle",
+        "hex": "#704738",
+        "stock": 10
+      }
+    ],
+    "featured": false,
+    "active": true
+  },
+  {
+    "slug": "tea-party-blush",
+    "name": "Tea Party Blush",
+    "brand": "MÉLORA Beauty",
+    "category": "face",
+    "kind": "Blush",
+    "size": "5 g",
+    "finish": "Soft powder",
+    "description": "Pick up a little color with a fluffy brush and sweep from the apples of the cheeks toward the temples.",
+    "priceCentavos": 39500,
+    "images": [
+      "/images/products/p11.jpg",
+      "/images/showcase/cream.jpg"
+    ],
+    "alt": "Warm blush powder with a brush",
+    "variants": [
+      {
+        "sku": "MB11-01",
+        "label": "Biscuit",
+        "hex": "#ba7962",
+        "stock": 21
+      },
+      {
+        "sku": "MB11-02",
+        "label": "Petal",
+        "hex": "#df8b8b",
+        "stock": 17
+      },
+      {
+        "sku": "MB11-03",
+        "label": "Rosewood",
+        "hex": "#af5e64",
+        "stock": 13
+      }
+    ],
+    "featured": true,
+    "active": true
+  },
+  {
+    "slug": "soft-pinch-liquid-blush",
+    "name": "Soft Pinch Liquid Blush",
+    "brand": "Rare Beauty",
+    "category": "face",
+    "kind": "Blush",
+    "size": "Full size",
+    "finish": "Dewy",
+    "description": "Try a tiny dot high on the cheek and blend outward. Compare a muted mauve with a bright pink.",
+    "priceCentavos": 129500,
+    "images": [
+      "/images/products/p12.jpg",
+      "/images/showcase/cream.jpg"
+    ],
+    "alt": "Painted swatches of pink and coral",
+    "variants": [
+      {
+        "sku": "MB12-01",
+        "label": "Hope",
+        "hex": "#bc7178",
+        "stock": 22
+      },
+      {
+        "sku": "MB12-02",
+        "label": "Happy",
+        "hex": "#e87494",
+        "stock": 19
+      }
+    ],
+    "featured": false,
+    "active": true
+  },
+  {
+    "slug": "tea-room-quad",
+    "name": "Tea Room Quad",
+    "brand": "MÉLORA Beauty",
+    "category": "eyes",
+    "kind": "Eyeshadow",
+    "size": "4 pans",
+    "finish": "Mixed",
+    "description": "Pair a light lid color with a deeper crease shade. Use the darkest pan as a soft liner.",
+    "priceCentavos": 52500,
+    "images": [
+      "/images/products/p13.jpg",
+      "/images/showcase/powder.jpg"
+    ],
+    "alt": "Open four-pan eyeshadow palettes",
+    "variants": [
+      {
+        "sku": "MB13-01",
+        "label": "Chai",
+        "hex": "#b28169",
+        "stock": 23
+      },
+      {
+        "sku": "MB13-02",
+        "label": "Berry",
+        "hex": "#c16874",
+        "stock": 21
+      }
+    ],
+    "featured": true,
+    "active": true
+  },
+  {
+    "slug": "stardust-single",
+    "name": "Stardust Single",
+    "brand": "MÉLORA Beauty",
+    "category": "eyes",
+    "kind": "Eyeshadow",
+    "size": "1.8 g",
+    "finish": "Shimmer",
+    "description": "Press one shimmer shade onto the lid for a single-color look with a reflective center.",
+    "priceCentavos": 22500,
+    "images": [
+      "/images/products/p14.jpg",
+      "/images/showcase/powder.jpg"
+    ],
+    "alt": "Loose pressed pigment in muted tones",
+    "variants": [
+      {
+        "sku": "MB14-01",
+        "label": "Plum",
+        "hex": "#93596b",
+        "stock": 24
+      },
+      {
+        "sku": "MB14-02",
+        "label": "Pewter",
+        "hex": "#777078",
+        "stock": 23
+      }
+    ],
+    "featured": false,
+    "active": true
+  },
+  {
+    "slug": "ribbon-lash-mascara",
+    "name": "Ribbon Lash Mascara",
+    "brand": "MÉLORA Beauty",
+    "category": "eyes",
+    "kind": "Mascara",
+    "size": "8 ml",
+    "finish": "Defined",
+    "description": "Use the tapered wand to comb through the outer lashes and separate the tips.",
+    "priceCentavos": 39500,
+    "images": [
+      "/images/products/p15.jpg",
+      "/images/showcase/powder.jpg"
+    ],
+    "alt": "Open mascara wand on pink",
+    "variants": [
+      {
+        "sku": "MB15-01",
+        "label": "Black",
+        "hex": "#211b1c",
+        "stock": 10
+      },
+      {
+        "sku": "MB15-02",
+        "label": "Brown",
+        "hex": "#533632",
+        "stock": 10
+      }
+    ],
+    "featured": false,
+    "active": true
+  },
+  {
+    "slug": "midnight-fan-mascara",
+    "name": "Midnight Fan Mascara",
+    "brand": "MÉLORA Beauty",
+    "category": "eyes",
+    "kind": "Mascara",
+    "size": "9 ml",
+    "finish": "Volume",
+    "description": "Place the brush near the lash roots and lift toward the ends for a full fan shape.",
+    "priceCentavos": 44500,
+    "images": [
+      "/images/products/p16.jpg",
+      "/images/showcase/powder.jpg"
+    ],
+    "alt": "Mascara tube and exposed wand",
+    "variants": [
+      {
+        "sku": "MB16-01",
+        "label": "Onyx",
+        "hex": "#191517",
+        "stock": 11
+      }
+    ],
+    "featured": false,
+    "active": true
+  },
+  {
+    "slug": "cloud-silk-face-cream",
+    "name": "Cloud Silk Face Cream",
+    "brand": "MÉLORA Beauty",
+    "category": "skin",
+    "kind": "Facial cream",
+    "size": "50 ml",
+    "finish": "Rich cream",
+    "description": "A rich texture for the last step of a simple evening routine. Smooth a small amount over the cheeks.",
+    "priceCentavos": 59500,
+    "images": [
+      "/images/products/p17.jpg",
+      "/images/showcase/water.jpg"
+    ],
+    "alt": "White face cream in an open jar",
+    "variants": [
+      {
+        "sku": "MB17-01",
+        "label": "Classic",
+        "hex": null,
+        "stock": 12
+      }
+    ],
+    "featured": true,
+    "active": true
+  },
+  {
+    "slug": "petal-water-gel",
+    "name": "Petal Water Gel",
+    "brand": "MÉLORA Beauty",
+    "category": "skin",
+    "kind": "Moisturizer",
+    "size": "45 ml",
+    "finish": "Gel cream",
+    "description": "A light gel texture for layering under makeup. Spread a thin layer before applying base color.",
+    "priceCentavos": 52500,
+    "images": [
+      "/images/products/p18.jpg",
+      "/images/showcase/water.jpg"
+    ],
+    "alt": "Open cream jar with a suspended lid",
+    "variants": [
+      {
+        "sku": "MB18-01",
+        "label": "Classic",
+        "hex": null,
+        "stock": 13
+      }
+    ],
+    "featured": false,
+    "active": true
+  },
+  {
+    "slug": "quiet-foam-cleanser",
+    "name": "Quiet Foam Cleanser",
+    "brand": "MÉLORA Beauty",
+    "category": "skin",
+    "kind": "Cleanser",
+    "size": "100 ml",
+    "finish": "Foam",
+    "description": "Work a small amount between wet palms to create a light foam, then rinse away.",
+    "priceCentavos": 37500,
+    "images": [
+      "/images/products/p19.jpg",
+      "/images/showcase/water.jpg"
+    ],
+    "alt": "Cleanser tube with a clear gel smear",
+    "variants": [
+      {
+        "sku": "MB19-01",
+        "label": "Classic",
+        "hex": null,
+        "stock": 14
+      }
+    ],
+    "featured": false,
+    "active": true
+  },
+  {
+    "slug": "morning-milk-cleanser",
+    "name": "Morning Milk Cleanser",
+    "brand": "MÉLORA Beauty",
+    "category": "skin",
+    "kind": "Cleanser",
+    "size": "120 ml",
+    "finish": "Milky",
+    "description": "A low-foam option for a short morning routine. Massage gently and rinse with water.",
+    "priceCentavos": 41500,
+    "images": [
+      "/images/products/p20.jpg",
+      "/images/showcase/water.jpg"
+    ],
+    "alt": "Pale skincare bottle surrounded by bubbles",
+    "variants": [
+      {
+        "sku": "MB20-01",
+        "label": "Classic",
+        "hex": null,
+        "stock": 15
+      }
+    ],
+    "featured": false,
+    "active": true
+  },
+  {
+    "slug": "daylight-sun-veil",
+    "name": "Daylight Sun Veil",
+    "brand": "MÉLORA Beauty",
+    "category": "skin",
+    "kind": "Sunscreen",
+    "size": "50 ml",
+    "finish": "Lotion",
+    "description": "Explore a light lotion texture in the daytime collection. This fictional item has no verified sun protection rating.",
+    "priceCentavos": 62500,
+    "images": [
+      "/images/products/p21.jpg",
+      "/images/showcase/water.jpg"
+    ],
+    "alt": "Skincare tube against a pink background",
+    "variants": [
+      {
+        "sku": "MB21-01",
+        "label": "Classic",
+        "hex": null,
+        "stock": 16
+      }
+    ],
+    "featured": false,
+    "active": true
+  },
+  {
+    "slug": "pearl-drop-serum",
+    "name": "Pearl Drop Serum",
+    "brand": "MÉLORA Beauty",
+    "category": "skin",
+    "kind": "Serum",
+    "size": "30 ml",
+    "finish": "Fluid",
+    "description": "A fluid layer for pairing with a cream. Press a few drops onto the cheeks before moisturizer.",
+    "priceCentavos": 56500,
+    "images": [
+      "/images/products/p22.jpg",
+      "/images/showcase/water.jpg"
+    ],
+    "alt": "Clear glass serum bottle with dropper",
+    "variants": [
+      {
+        "sku": "MB22-01",
+        "label": "Classic",
+        "hex": null,
+        "stock": 17
+      }
+    ],
+    "featured": true,
+    "active": true
+  },
+  {
+    "slug": "silk-fan-brush",
+    "name": "Silk Fan Brush",
+    "brand": "MÉLORA Beauty",
+    "category": "tools",
+    "kind": "Makeup brush",
+    "size": "1 piece",
+    "finish": "Soft bristles",
+    "description": "Use the rounded tip to sweep powder along the cheek. Wash gently and lay flat to dry.",
+    "priceCentavos": 29500,
+    "images": [
+      "/images/products/p23.jpg",
+      "/images/showcase/blend.jpg"
+    ],
+    "alt": "Makeup brush on a light background",
+    "variants": [
+      {
+        "sku": "MB23-01",
+        "label": "Rose gold",
+        "hex": "#b98265",
+        "stock": 18
+      }
+    ],
+    "featured": false,
+    "active": true
+  },
+  {
+    "slug": "petal-blender",
+    "name": "Petal Blender",
+    "brand": "MÉLORA Beauty",
+    "category": "tools",
+    "kind": "Makeup sponge",
+    "size": "1 piece",
+    "finish": "Soft sponge",
+    "description": "Use the rounded side to press in base color and the pointed tip to reach small corners.",
+    "priceCentavos": 19500,
+    "images": [
+      "/images/products/p24.jpg",
+      "/images/showcase/blend.jpg"
+    ],
+    "alt": "Teardrop makeup sponge",
+    "variants": [
+      {
+        "sku": "MB24-01",
+        "label": "Rose",
+        "hex": "#d69e93",
+        "stock": 19
+      },
+      {
+        "sku": "MB24-02",
+        "label": "Sage",
+        "hex": "#929975",
+        "stock": 3
+      }
+    ],
+    "featured": true,
+    "active": true
+  }
+]

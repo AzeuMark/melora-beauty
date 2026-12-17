@@ -1,0 +1,37 @@
+[
+  {
+    "slug": "lips",
+    "name": "Lips",
+    "image": "/images/categories/lips.jpg",
+    "sort": 1,
+    "active": true
+  },
+  {
+    "slug": "face",
+    "name": "Face",
+    "image": "/images/categories/face.jpg",
+    "sort": 2,
+    "active": true
+  },
+  {
+    "slug": "eyes",
+    "name": "Eyes",
+    "image": "/images/categories/eyes.jpg",
+    "sort": 3,
+    "active": true
+  },
+  {
+    "slug": "skin",
+    "name": "Skincare",
+    "image": "/images/categories/skin.jpg",
+    "sort": 4,
+    "active": true
+  },
+  {
+    "slug": "tools",
+    "name": "Tools",
+    "image": "/images/categories/tools.jpg",
+    "sort": 5,
+    "active": true
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "name": "melora-beauty-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MÉLORA Beauty — Philippine classroom storefront demo (MERN + TypeScript)",
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "verify": "node scripts/verify.mjs",
+    "dev": "node scripts/dev.mjs",
+    "build": "node scripts/run-all.mjs build",
+    "typecheck": "node scripts/run-all.mjs typecheck",
+    "lint": "node scripts/run-all.mjs lint",
+    "test": "node scripts/run-all.mjs test",
+    "test:e2e": "node scripts/e2e.mjs",
+    "seed": "npm --prefix server run seed",
+    "admin": "npm --prefix server run admin"
+  }
+}

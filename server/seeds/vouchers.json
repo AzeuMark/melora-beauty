@@ -1,0 +1,18 @@
+[
+  {
+    "code": "GLOW10",
+    "kind": "percent",
+    "value": 10,
+    "minCentavos": 100000,
+    "capCentavos": 20000,
+    "active": true
+  },
+  {
+    "code": "PETAL50",
+    "kind": "fixed",
+    "value": 5000,
+    "minCentavos": 50000,
+    "capCentavos": 5000,
+    "active": true
+  }
+]

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="MÉLORA Beauty">
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#FAF7F2" stroke="#C6A46C" stroke-width="2" />
+  <rect x="7" y="7" width="50" height="50" rx="10" fill="none" stroke="#C6A46C" stroke-opacity="0.45" stroke-width="0.9" />
+  <!-- Champagne acute accent motif -->
+  <path d="M36.5 14.5 L42.5 10.2" stroke="#C6A46C" stroke-width="2.4" stroke-linecap="round" />
+  <!-- High-contrast editorial serif M -->
+  <path
+    d="M15.5 47.5 V45.8 C18.1 45.5 19.1 44.3 19.1 41.4 V23.2 C19.1 20.5 18.1 19.5 15.5 19.2 V17.5 H23.8 L32.2 38.6 L40.4 17.5 H48.5 V19.2 C45.9 19.5 44.9 20.5 44.9 23.2 V41.4 C44.9 44.3 45.9 45.5 48.5 45.8 V47.5 H37.8 V45.8 C40.4 45.5 41.3 44.3 41.3 41.4 V22.4 L31.7 46.8 H30.7 L21.4 22.8 V41.4 C21.4 44.3 22.4 45.5 25.1 45.8 V47.5 Z"
+    fill="#3D2926"
+  />
+</svg>

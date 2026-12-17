@@ -1,0 +1,842 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MÉLORA Beauty • The collection</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#3d2926;background:#faf7f2;font:15px/1.5 Arial,sans-serif}header,footer{text-align:center;padding:9px;background:#3d2926;color:#faf7f2;font-size:12px;letter-spacing:.04em}a,button{color:inherit;text-decoration:none;cursor:pointer}button,input{font:inherit;background:transparent;border:none;padding:0}nav,.row,.controls,.filters{display:flex;align-items:center;gap:20px}nav,.row{justify-content:space-between}nav{padding:22px 5%;font-size:13px}nav>a{flex:1}nav a:last-child{text-align:right}.logo{text-align:center;font:32px/1 Georgia;letter-spacing:.14em}.logo small{display:block;font:10px Arial;letter-spacing:.55em;margin-top:6px}
+.hero{display:grid;grid-template-columns:44% 56%;background:#f1deda;position:relative}.hero img{width:100%;height:100%;position:absolute;object-fit:cover;inset:0}.art{position:relative;min-height:250px}.copy{padding:6vw 3vw 4vw 6vw;align-self:center}h1,h2,h3{font:normal 6.2vw/.98 Georgia;letter-spacing:-.05em;margin:24px 0}i{color:#89484f}h2{font-size:clamp(32px,4vw,58px)}h3{font-size:32px}p{max-width:380px}small,.label{font:11px/1.4 Arial;letter-spacing:.16em;text-transform:uppercase}.cta{display:inline-block;background:#3d2926;color:white;padding:15px 28px;margin:12px 0 32px;border-radius:30px;font-size:14px}.cta:hover{background:#733f44}.controls button,.close{border:1px solid #ac8f83;border-radius:50%;width:44px;height:44px;font-size:20px}.controls button:hover,.close:hover{background:white}.shop{padding:4vw 5% 6vw}.filters{flex-wrap:wrap;gap:8px;margin:10px 0 28px}.filters button,input{border:1px solid #c9b5ac;padding:10px 18px;border-radius:30px;font-size:14px}.filters [aria-pressed=true]{background:#3d2926;color:white}input{width:230px;color:inherit}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:34px 20px}.card{text-align:left;align-self:start}.card img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;margin-bottom:15px;transition:.3s}.card:hover img{border-radius:60px 0}.card strong{display:block;font:22px Georgia;margin:5px 0}.card small{font-size:10px}.dot{display:inline-block;width:16px;height:16px;border-radius:50%;margin:0 2px;vertical-align:middle}.price{margin-top:9px;display:flex;justify-content:space-between;flex-wrap:wrap}dialog{width:min(820px,94%);padding:0;background:#faf7f2;color:inherit;border:0;max-height:90dvh}dialog::backdrop{background:#27151088}.detail{display:grid;grid-template-columns:1fr 1fr}.detail img{width:100%;height:100%;max-height:570px;object-fit:cover}.info{padding:60px 28px 28px}.close{position:absolute;right:10px;top:10px;background:#faf7f2}.shade{padding:10px;border-radius:22px;border:1px solid #c9b5ac;margin:3px;font-size:14px}.shade[aria-pressed=true]{box-shadow:0 0 0 2px #3d2926}footer{padding:35px 10px;line-height:2}footer b{display:inline-block;color:#c88f91;font-size:17px;animation:pulse 2.4s ease 2}@keyframes pulse{50%{transform:scale(1.15)}}:focus-visible{outline:3px solid #89484f;outline-offset:3px}@media(max-width:900px){.grid{grid-template-columns:repeat(3,1fr)}}@media(max-width:700px){nav{gap:6px;font-size:12px}.logo{font-size:22px}.hero,.detail{display:flex;flex-direction:column}.art{order:-1;min-height:58vw}.copy{width:100%;padding:24px 6%}h1{font-size:13vw;margin:12px 0}.cta{margin:8px 0}.controls{float:right;gap:8px;margin-top:11px}.grid{grid-template-columns:repeat(2,1fr);gap:24px 12px}.row{display:block}.filters{margin-top:16px}.filters button{padding:9px 14px}.card strong{font-size:18px}input{width:100%}.detail img{height:30vh}.info{padding:22px}header{font-size:10px}.shop{padding-bottom:40px}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+<header>Classroom preview &nbsp; · &nbsp; Illustrative photos and prices &nbsp; · &nbsp; No orders</header>
+<nav><a href="#shop">Collection</a><div class="logo">MÉLORA<small>BEAUTY</small></div><a href="#shop" id="find">Search</a></nav>
+<main><section class="hero"><div class="copy"><span class="label" id="eyebrow"></span><h1 id="title" aria-live="polite"></h1><p id="desc"></p><a href="#shop" class="cta" id="shoplink"></a><div class="controls"><button aria-label="Previous slide" id="prev">←</button><span class="label" id="count"></span><button aria-label="Next slide" id="next">→</button></div></div><div class="art"><img id="hero" alt=""></div></section>
+<section class="shop" id="shop"><div class="row"><h2>The collection</h2><input id="search" type="search" aria-label="Search products" placeholder="Search by name or shade"></div><div class="filters" id="filters"></div><div class="grid" id="grid"></div><p id="status" role="status"></p></section></main>
+<footer>© 2026 MÉLORA Beauty. All rights reserved.<br>Made with <b aria-label="love">♡</b> by Jen B. Opeso and Groupmates</footer>
+<dialog aria-labelledby="product"><button class="close" aria-label="Close" onclick="this.closest('dialog').close()">×</button><div class="detail" id="detail"></div></dialog>
+<script>
+const products=[
+  {
+    "slug": "rose-letter-lipstick",
+    "name": "Rose Letter Lipstick",
+    "brand": "MÉLORA Beauty",
+    "category": "lips",
+    "kind": "Lipstick",
+    "size": "3.5 g",
+    "finish": "Satin",
+    "description": "Trace the cupid’s bow with the tip, then turn the bullet on its side for a soft wash of rose.",
+    "priceCentavos": 39500,
+    "images": [
+      "/images/products/p01.jpg",
+      "/images/showcase/pigment.jpg"
+    ],
+    "alt": "Rose lipstick beside its dark case",
+    "variants": [
+      {
+        "sku": "MB01-01",
+        "label": "Tea Rose",
+        "hex": "#b66865",
+        "stock": 11
+      },
+      {
+        "sku": "MB01-02",
+        "label": "Fig",
+        "hex": "#93414d",
+        "stock": 12
+      },
+      {
+        "sku": "MB01-03",
+        "label": "Cocoa",
+        "hex": "#7a4235",
+        "stock": 13
+      }
+    ],
+    "featured": true,
+    "active": true
+  },
+  {
+    "slug": "after-hours-lipstick",
+    "name": "After Hours Lipstick",
+    "brand": "MÉLORA Beauty",
+    "category": "lips",
+    "kind": "Lipstick",
+    "size": "3 g",
+    "finish": "Velvet",
+    "description": "A deeper red for an evening look. Blot once for a muted edge or add a second pass for definition.",
+    "priceCentavos": 42500,
+    "images": [
+      "/images/products/p02.jpg",
+      "/images/showcase/pigment.jpg"
+    ],
+    "alt": "Open dark red lipstick on a neutral surface",
+    "variants": [
+      {
+        "sku": "MB02-01",
+        "label": "Merlot",
+        "hex": "#842639",
+        "stock": 12
+      },
+      {
+        "sku": "MB02-02",
+        "label": "Dahlia",
+        "hex": "#ab3546",
+        "stock": 0
+      }
+    ],
+    "featured": false,
+    "active": true
+  },
+  {
+    "slug": "petal-ink-lip-tint",
+    "name": "Petal Ink Lip Tint",
+    "brand": "MÉLORA Beauty",
+    "category": "lips",
+    "kind": "Lip tint",
+    "size": "5 ml",
+    "finish": "Sheer",
+    "description": "Dot the tint at the center of the lips and tap outward for a soft gradient.",
+    "priceCentavos": 28500,
+    "images": [
+      "/images/products/p03.jpg",
+      "/images/showcase/pigment.jpg"
+    ],
+    "alt": "Berry tint and applicator on pink",
+    "variants": [
+      {
+        "sku": "MB03-01",
+        "label": "Cherry",
+        "hex": "#b93147",
+        "stock": 13
+      },
+      {
+        "sku": "MB03-02",
+        "label": "Guava",
+        "hex": "#d56a73",
+        "stock": 16
+      },
+      {
+        "sku": "MB03-03",
+        "label": "Mulberry",
+        "hex": "#8c3656",
+        "stock": 19
+      }
+    ],
+    "featured": true,
+    "active": true
+  },
+  {
+    "slug": "peptide-lip-tint",
+    "name": "Peptide Lip Tint",
+    "brand": "rhode",
+    "category": "lips",
+    "kind": "Lip tint",
+    "size": "Full size",
+    "finish": "Glossy",
+    "description": "Compare sheer pink with rose taupe in the shade picker. Try either over a neutral lip pencil.",
+    "priceCentavos": 99500,
+    "images": [
+      "/images/products/p04.jpg",
+      "/images/showcase/pigment.jpg"
+    ],
+    "alt": "Rose lip color and a matching swatch",
+    "variants": [
+      {
+        "sku": "MB04-01",
+        "label": "Ribbon",
+        "hex": "#e5a3a1",
+        "stock": 14
+      },
+      {
+        "sku": "MB04-02",
+        "label": "Toast",
+        "hex": "#ab7466",
+        "stock": 18
+      }
+    ],
+    "featured": false,
+    "active": true
+  },
+  {
+    "slug": "sunday-syrup-gloss",
+    "name": "Sunday Syrup Gloss",
+    "brand": "MÉLORA Beauty",
+    "category": "lips",
+    "kind": "Lip gloss",
+    "size": "6 ml",
+    "finish": "Glassy",
+    "description": "A translucent layer of peach or pink. Sweep just over the center for a spot of shine.",
+    "priceCentavos": 32500,
+    "images": [
+      "/images/products/p05.jpg",
+      "/images/showcase/pigment.jpg"
+    ],
+    "alt": "Two gloss colors with applicators",
+    "variants": [
+      {
+        "sku": "MB05-01",
+        "label": "Apricot",
+        "hex": "#e99c85",
+        "stock": 15
+      },
+      {
+        "sku": "MB05-02",
+        "label": "Peony",
+        "hex": "#dc8090",
+        "stock": 20
+      }
+    ],
+    "featured": false,
+    "active": true
+  },
+  {
+    "slug": "mirror-lake-gloss",
+    "name": "Mirror Lake Gloss",
+    "brand": "MÉLORA Beauty",
+    "category": "lips",
+    "kind": "Lip gloss",
+    "size": "5 ml",
+    "finish": "High shine",
+    "description": "Keep the rest of the face simple and choose a barely tinted top coat for the lips.",
+    "priceCentavos": 29900,
+    "images": [
+      "/images/products/p06.jpg",
+      "/images/showcase/pigment.jpg"
+    ],
+    "alt": "Pale gloss with gold cap on pink",
+    "variants": [
+      {
+        "sku": "MB06-01",
+        "label": "Crystal",
+        "hex": "#f6ded6",
+        "stock": 16
+      },
+      {
+        "sku": "MB06-02",
+        "label": "Shell",
+        "hex": "#eeb7ad",
+        "stock": 22
+      }
+    ],
+    "featured": false,
+    "active": true
+  },
+  {
+    "slug": "second-light-foundation",
+    "name": "Second Light Foundation",
+    "brand": "MÉLORA Beauty",
+    "category": "face",
+    "kind": "Foundation",
+    "size": "30 ml",
+    "finish": "Natural",
+    "description": "Start with a small pump and blend from the center of the face for light, even-looking color.",
+    "priceCentavos": 69500,
+    "images": [
+      "/images/products/p07.jpg",
+      "/images/showcase/cream.jpg"
+    ],
+    "alt": "Pump bottle of liquid foundation",
+    "variants": [
+      {
+        "sku": "MB07-01",
+        "label": "Pearl",
+        "hex": "#f4d5bc",
+        "stock": 17
+      },
+      {
+        "sku": "MB07-02",
+        "label": "Sand",
+        "hex": "#dba17d",
+        "stock": 24
+      },
+      {
+        "sku": "MB07-03",
+        "label": "Amber",
+        "hex": "#b67953",
+        "stock": 16
+      },
+      {
+        "sku": "MB07-04",
+        "label": "Mocha",
+        "hex": "#774635",
+        "stock": 23
+      }
+    ],
+    "featured": true,
+    "active": true
+  },
+  {
+    "slug": "studio-veil-foundation",
+    "name": "Studio Veil Foundation",
+    "brand": "MÉLORA Beauty",
+    "category": "face",
+    "kind": "Foundation",
+    "size": "30 ml",
+    "finish": "Soft matte",
+    "description": "Use a dense brush to press a thin layer onto the T-zone. Build only where you want extra coverage.",
+    "priceCentavos": 74500,
+    "images": [
+      "/images/products/p08.jpg",
+      "/images/showcase/cream.jpg"
+    ],
+    "alt": "Foundation with a brush and cosmetic swatches",
+    "variants": [
+      {
+        "sku": "MB08-01",
+        "label": "Linen",
+        "hex": "#edc9a9",
+        "stock": 18
+      },
+      {
+        "sku": "MB08-02",
+        "label": "Honey",
+        "hex": "#c98e60",
+        "stock": 11
+      },
+      {
+        "sku": "MB08-03",
+        "label": "Chestnut",
+        "hex": "#985938",
+        "stock": 19
+      },
+      {
+        "sku": "MB08-04",
+        "label": "Umber",
+        "hex": "#613625",
+        "stock": 12
+      }
+    ],
+    "featured": false,
+    "active": true
+  },
+  {
+    "slug": "detail-wand-concealer",
+    "name": "Detail Wand Concealer",
+    "brand": "MÉLORA Beauty",
+    "category": "face",
+    "kind": "Concealer",
+    "size": "6 ml",
+    "finish": "Natural",
+    "description": "Use the tip for small areas and the flat side for a wider sweep. Blend the edges with a fingertip.",
+    "priceCentavos": 37500,
+    "images": [
+      "/images/products/p09.jpg",
+      "/images/showcase/cream.jpg"
+    ],
+    "alt": "Small tubes of complexion color",
+    "variants": [
+      {
+        "sku": "MB09-01",
+        "label": "Oat",
+        "hex": "#f0cfb0",
+        "stock": 19
+      },
+      {
+        "sku": "MB09-02",
+        "label": "Beige",
+        "hex": "#ce996f",
+        "stock": 13
+      },
+      {
+        "sku": "MB09-03",
+        "label": "Cacao",
+        "hex": "#8f533b",
+        "stock": 22
+      }
+    ],
+    "featured": false,
+    "active": true
+  },
+  {
+    "slug": "pocket-edit-concealer",
+    "name": "Pocket Edit Concealer",
+    "brand": "MÉLORA Beauty",
+    "category": "face",
+    "kind": "Concealer",
+    "size": "3 g",
+    "finish": "Cream",
+    "description": "A twist-up stick for precise touch-ups. Pat a thin layer onto the areas you want to cover.",
+    "priceCentavos": 34500,
+    "images": [
+      "/images/products/p10.jpg",
+      "/images/showcase/cream.jpg"
+    ],
+    "alt": "Cream complexion stick in a black tube",
+    "variants": [
+      {
+        "sku": "MB10-01",
+        "label": "Ivory",
+        "hex": "#f2d1b0",
+        "stock": 20
+      },
+      {
+        "sku": "MB10-02",
+        "label": "Caramel",
+        "hex": "#bf8256",
+        "stock": 15
+      },
+      {
+        "sku": "MB10-03",
+        "label": "Truffle",
+        "hex": "#704738",
+        "stock": 10
+      }
+    ],
+    "featured": false,
+    "active": true
+  },
+  {
+    "slug": "tea-party-blush",
+    "name": "Tea Party Blush",
+    "brand": "MÉLORA Beauty",
+    "category": "face",
+    "kind": "Blush",
+    "size": "5 g",
+    "finish": "Soft powder",
+    "description": "Pick up a little color with a fluffy brush and sweep from the apples of the cheeks toward the temples.",
+    "priceCentavos": 39500,
+    "images": [
+      "/images/products/p11.jpg",
+      "/images/showcase/cream.jpg"
+    ],
+    "alt": "Warm blush powder with a brush",
+    "variants": [
+      {
+        "sku": "MB11-01",
+        "label": "Biscuit",
+        "hex": "#ba7962",
+        "stock": 21
+      },
+      {
+        "sku": "MB11-02",
+        "label": "Petal",
+        "hex": "#df8b8b",
+        "stock": 17
+      },
+      {
+        "sku": "MB11-03",
+        "label": "Rosewood",
+        "hex": "#af5e64",
+        "stock": 13
+      }
+    ],
+    "featured": true,
+    "active": true
+  },
+  {
+    "slug": "soft-pinch-liquid-blush",
+    "name": "Soft Pinch Liquid Blush",
+    "brand": "Rare Beauty",
+    "category": "face",
+    "kind": "Blush",
+    "size": "Full size",
+    "finish": "Dewy",
+    "description": "Try a tiny dot high on the cheek and blend outward. Compare a muted mauve with a bright pink.",
+    "priceCentavos": 129500,
+    "images": [
+      "/images/products/p12.jpg",
+      "/images/showcase/cream.jpg"
+    ],
+    "alt": "Painted swatches of pink and coral",
+    "variants": [
+      {
+        "sku": "MB12-01",
+        "label": "Hope",
+        "hex": "#bc7178",
+        "stock": 22
+      },
+      {
+        "sku": "MB12-02",
+        "label": "Happy",
+        "hex": "#e87494",
+        "stock": 19
+      }
+    ],
+    "featured": false,
+    "active": true
+  },
+  {
+    "slug": "tea-room-quad",
+    "name": "Tea Room Quad",
+    "brand": "MÉLORA Beauty",
+    "category": "eyes",
+    "kind": "Eyeshadow",
+    "size": "4 pans",
+    "finish": "Mixed",
+    "description": "Pair a light lid color with a deeper crease shade. Use the darkest pan as a soft liner.",
+    "priceCentavos": 52500,
+    "images": [
+      "/images/products/p13.jpg",
+      "/images/showcase/powder.jpg"
+    ],
+    "alt": "Open four-pan eyeshadow palettes",
+    "variants": [
+      {
+        "sku": "MB13-01",
+        "label": "Chai",
+        "hex": "#b28169",
+        "stock": 23
+      },
+      {
+        "sku": "MB13-02",
+        "label": "Berry",
+        "hex": "#c16874",
+        "stock": 21
+      }
+    ],
+    "featured": true,
+    "active": true
+  },
+  {
+    "slug": "stardust-single",
+    "name": "Stardust Single",
+    "brand": "MÉLORA Beauty",
+    "category": "eyes",
+    "kind": "Eyeshadow",
+    "size": "1.8 g",
+    "finish": "Shimmer",
+    "description": "Press one shimmer shade onto the lid for a single-color look with a reflective center.",
+    "priceCentavos": 22500,
+    "images": [
+      "/images/products/p14.jpg",
+      "/images/showcase/powder.jpg"
+    ],
+    "alt": "Loose pressed pigment in muted tones",
+    "variants": [
+      {
+        "sku": "MB14-01",
+        "label": "Plum",
+        "hex": "#93596b",
+        "stock": 24
+      },
+      {
+        "sku": "MB14-02",
+        "label": "Pewter",
+        "hex": "#777078",
+        "stock": 23
+      }
+    ],
+    "featured": false,
+    "active": true
+  },
+  {
+    "slug": "ribbon-lash-mascara",
+    "name": "Ribbon Lash Mascara",
+    "brand": "MÉLORA Beauty",
+    "category": "eyes",
+    "kind": "Mascara",
+    "size": "8 ml",
+    "finish": "Defined",
+    "description": "Use the tapered wand to comb through the outer lashes and separate the tips.",
+    "priceCentavos": 39500,
+    "images": [
+      "/images/products/p15.jpg",
+      "/images/showcase/powder.jpg"
+    ],
+    "alt": "Open mascara wand on pink",
+    "variants": [
+      {
+        "sku": "MB15-01",
+        "label": "Black",
+        "hex": "#211b1c",
+        "stock": 10
+      },
+      {
+        "sku": "MB15-02",
+        "label": "Brown",
+        "hex": "#533632",
+        "stock": 10
+      }
+    ],
+    "featured": false,
+    "active": true
+  },
+  {
+    "slug": "midnight-fan-mascara",
+    "name": "Midnight Fan Mascara",
+    "brand": "MÉLORA Beauty",
+    "category": "eyes",
+    "kind": "Mascara",
+    "size": "9 ml",
+    "finish": "Volume",
+    "description": "Place the brush near the lash roots and lift toward the ends for a full fan shape.",
+    "priceCentavos": 44500,
+    "images": [
+      "/images/products/p16.jpg",
+      "/images/showcase/powder.jpg"
+    ],
+    "alt": "Mascara tube and exposed wand",
+    "variants": [
+      {
+        "sku": "MB16-01",
+        "label": "Onyx",
+        "hex": "#191517",
+        "stock": 11
+      }
+    ],
+    "featured": false,
+    "active": true
+  },
+  {
+    "slug": "cloud-silk-face-cream",
+    "name": "Cloud Silk Face Cream",
+    "brand": "MÉLORA Beauty",
+    "category": "skin",
+    "kind": "Facial cream",
+    "size": "50 ml",
+    "finish": "Rich cream",
+    "description": "A rich texture for the last step of a simple evening routine. Smooth a small amount over the cheeks.",
+    "priceCentavos": 59500,
+    "images": [
+      "/images/products/p17.jpg",
+      "/images/showcase/water.jpg"
+    ],
+    "alt": "White face cream in an open jar",
+    "variants": [
+      {
+        "sku": "MB17-01",
+        "label": "Classic",
+        "hex": null,
+        "stock": 12
+      }
+    ],
+    "featured": true,
+    "active": true
+  },
+  {
+    "slug": "petal-water-gel",
+    "name": "Petal Water Gel",
+    "brand": "MÉLORA Beauty",
+    "category": "skin",
+    "kind": "Moisturizer",
+    "size": "45 ml",
+    "finish": "Gel cream",
+    "description": "A light gel texture for layering under makeup. Spread a thin layer before applying base color.",
+    "priceCentavos": 52500,
+    "images": [
+      "/images/products/p18.jpg",
+      "/images/showcase/water.jpg"
+    ],
+    "alt": "Open cream jar with a suspended lid",
+    "variants": [
+      {
+        "sku": "MB18-01",
+        "label": "Classic",
+        "hex": null,
+        "stock": 13
+      }
+    ],
+    "featured": false,
+    "active": true
+  },
+  {
+    "slug": "quiet-foam-cleanser",
+    "name": "Quiet Foam Cleanser",
+    "brand": "MÉLORA Beauty",
+    "category": "skin",
+    "kind": "Cleanser",
+    "size": "100 ml",
+    "finish": "Foam",
+    "description": "Work a small amount between wet palms to create a light foam, then rinse away.",
+    "priceCentavos": 37500,
+    "images": [
+      "/images/products/p19.jpg",
+      "/images/showcase/water.jpg"
+    ],
+    "alt": "Cleanser tube with a clear gel smear",
+    "variants": [
+      {
+        "sku": "MB19-01",
+        "label": "Classic",
+        "hex": null,
+        "stock": 14
+      }
+    ],
+    "featured": false,
+    "active": true
+  },
+  {
+    "slug": "morning-milk-cleanser",
+    "name": "Morning Milk Cleanser",
+    "brand": "MÉLORA Beauty",
+    "category": "skin",
+    "kind": "Cleanser",
+    "size": "120 ml",
+    "finish": "Milky",
+    "description": "A low-foam option for a short morning routine. Massage gently and rinse with water.",
+    "priceCentavos": 41500,
+    "images": [
+      "/images/products/p20.jpg",
+      "/images/showcase/water.jpg"
+    ],
+    "alt": "Pale skincare bottle surrounded by bubbles",
+    "variants": [
+      {
+        "sku": "MB20-01",
+        "label": "Classic",
+        "hex": null,
+        "stock": 15
+      }
+    ],
+    "featured": false,
+    "active": true
+  },
+  {
+    "slug": "daylight-sun-veil",
+    "name": "Daylight Sun Veil",
+    "brand": "MÉLORA Beauty",
+    "category": "skin",
+    "kind": "Sunscreen",
+    "size": "50 ml",
+    "finish": "Lotion",
+    "description": "Explore a light lotion texture in the daytime collection. This fictional item has no verified sun protection rating.",
+    "priceCentavos": 62500,
+    "images": [
+      "/images/products/p21.jpg",
+      "/images/showcase/water.jpg"
+    ],
+    "alt": "Skincare tube against a pink background",
+    "variants": [
+      {
+        "sku": "MB21-01",
+        "label": "Classic",
+        "hex": null,
+        "stock": 16
+      }
+    ],
+    "featured": false,
+    "active": true
+  },
+  {
+    "slug": "pearl-drop-serum",
+    "name": "Pearl Drop Serum",
+    "brand": "MÉLORA Beauty",
+    "category": "skin",
+    "kind": "Serum",
+    "size": "30 ml",
+    "finish": "Fluid",
+    "description": "A fluid layer for pairing with a cream. Press a few drops onto the cheeks before moisturizer.",
+    "priceCentavos": 56500,
+    "images": [
+      "/images/products/p22.jpg",
+      "/images/showcase/water.jpg"
+    ],
+    "alt": "Clear glass serum bottle with dropper",
+    "variants": [
+      {
+        "sku": "MB22-01",
+        "label": "Classic",
+        "hex": null,
+        "stock": 17
+      }
+    ],
+    "featured": true,
+    "active": true
+  },
+  {
+    "slug": "silk-fan-brush",
+    "name": "Silk Fan Brush",
+    "brand": "MÉLORA Beauty",
+    "category": "tools",
+    "kind": "Makeup brush",
+    "size": "1 piece",
+    "finish": "Soft bristles",
+    "description": "Use the rounded tip to sweep powder along the cheek. Wash gently and lay flat to dry.",
+    "priceCentavos": 29500,
+    "images": [
+      "/images/products/p23.jpg",
+      "/images/showcase/blend.jpg"
+    ],
+    "alt": "Makeup brush on a light background",
+    "variants": [
+      {
+        "sku": "MB23-01",
+        "label": "Rose gold",
+        "hex": "#b98265",
+        "stock": 18
+      }
+    ],
+    "featured": false,
+    "active": true
+  },
+  {
+    "slug": "petal-blender",
+    "name": "Petal Blender",
+    "brand": "MÉLORA Beauty",
+    "category": "tools",
+    "kind": "Makeup sponge",
+    "size": "1 piece",
+    "finish": "Soft sponge",
+    "description": "Use the rounded side to press in base color and the pointed tip to reach small corners.",
+    "priceCentavos": 19500,
+    "images": [
+      "/images/products/p24.jpg",
+      "/images/showcase/blend.jpg"
+    ],
+    "alt": "Teardrop makeup sponge",
+    "variants": [
+      {
+        "sku": "MB24-01",
+        "label": "Rose",
+        "hex": "#d69e93",
+        "stock": 19
+      },
+      {
+        "sku": "MB24-02",
+        "label": "Sage",
+        "hex": "#929975",
+        "stock": 3
+      }
+    ],
+    "featured": true,
+    "active": true
+  }
+]
+,categories=[{slug:'',name:'All'},...[
+  {
+    "slug": "lips",
+    "name": "Lips",
+    "image": "/images/categories/lips.jpg",
+    "sort": 1,
+    "active": true
+  },
+  {
+    "slug": "face",
+    "name": "Face",
+    "image": "/images/categories/face.jpg",
+    "sort": 2,
+    "active": true
+  },
+  {
+    "slug": "eyes",
+    "name": "Eyes",
+    "image": "/images/categories/eyes.jpg",
+    "sort": 3,
+    "active": true
+  },
+  {
+    "slug": "skin",
+    "name": "Skincare",
+    "image": "/images/categories/skin.jpg",
+    "sort": 4,
+    "active": true
+  },
+  {
+    "slug": "tools",
+    "name": "Tools",
+    "image": "/images/categories/tools.jpg",
+    "sort": 5,
+    "active": true
+  }
+]
+],q=id=>document.getElementById(id),money=n=>'₱'+(n/100).toLocaleString('en-PH'),base='client/public'
+let slide=0,filter=''
+const slides=[['first-light','The everyday edit','Your Beauty,<br><i>Softly Elevated.</i>','From a rose-tinted lip to a soft wash of blush, find the colors that feel like you.','Explore all',''],['lip-edit','The lip edit','A little<br><i>more rose.</i>','Try a sheer tint, a satin finish or a glassy gloss.','Explore lips','lips'],['skin-ritual','The skin ritual','A quiet<br><i>morning.</i>','Choose a cleanser, serum and cream for your shelf.','Explore skin','skin']]
+function show(i){slide=(i+3)%3;let [img,tag,title,desc,cta,cat]=slides[slide];q('hero').src=base+'/images/banners/'+img+'.jpg';q('eyebrow').textContent=tag;q('title').innerHTML=title;q('desc').textContent=desc;q('shoplink').textContent=cta+'  →';q('shoplink').onclick=()=>choose(cat);q('count').textContent='0'+(slide+1)+' / 03'}
+q('prev').onclick=()=>show(slide-1);q('next').onclick=()=>show(slide+1);q('find').onclick=()=>{choose('');q('search').focus()}
+const dot=v=>v.hex?'<span class="dot" style="background:'+v.hex+'"></span>':''
+function choose(c){filter=c;q('search').value='';render()}
+function render(){q('filters').innerHTML=categories.map((c,i)=>'<button aria-pressed="'+(filter===c.slug)+'" onclick="choose(categories['+i+'].slug)">'+c.name+'</button>').join('')
+let out=products.filter(p=>(!filter||p.category===filter)&&[p.name,p.kind,p.brand,...p.variants.map(v=>v.label)].join(' ').toLowerCase().includes(q('search').value.trim().toLowerCase()))
+q('grid').innerHTML=out.map(p=>'<button class="card" onclick="openItem('+products.indexOf(p)+')"><img loading="lazy" alt="'+p.alt+'" src="'+base+p.images[0]+'"><small>'+p.brand+'</small><strong>'+p.name+'</strong><span class="price">'+money(p.priceCentavos)+'<span>'+p.variants.map(dot).join('')+'</span></span></button>').join('')
+q('status').textContent=out.length?out.length+' items · Select a product to see details.':'No matches. Choose All to reset.'}
+function openItem(i){const p=products[i];q('detail').innerHTML='<img alt="'+p.alt+'" src="'+base+p.images[0]+'"><div class="info"><small>'+p.brand+'</small><h3 id="product">'+p.name+'</h3>'+money(p.priceCentavos)+' · '+p.size+' · '+p.finish+'<p>'+p.description+'</p>'+p.variants.map((v,j)=>'<button class="shade" onclick="pick('+i+','+j+')">'+dot(v)+' '+v.label+'</button>').join('')+'<p id="stock" aria-live="polite"></p><small>Illustrative photo • classroom sample</small></div>';pick(i,0);document.querySelector('dialog').showModal()}
+function pick(i,j){let v=products[i].variants[j];document.querySelectorAll('.shade').forEach((e,k)=>e.setAttribute('aria-pressed',j===k));q('stock').textContent=v.label+' · '+(v.stock?v.stock+' in stock':'Sold out')}
+q('search').oninput=render;render();show(0)
+</script></html>

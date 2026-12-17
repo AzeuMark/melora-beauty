@@ -1,0 +1,1693 @@
+MÉLORA Beauty | Universal implementation brief
+
+Use the project specifications below. These are UTF-8 source documents grouped by relative file path. The original offline preview and the 40 JPG files are in the ZIP. If only this text is attached, preserve all local asset paths and build without overwriting them. The user can merge the images from the ZIP. Do not fabricate test results.
+
+
+===== FILE MASTER-PROMPT.txt =====
+
+Build MÉLORA Beauty as a working school demonstration using the supplied project files or AI-BRIEF.txt. Read INSTRUCTIONS.md and development-checklist.md first. Inspect any existing work and preserve it. Implement the project, including the MERN client and server, in order through every phase. Use the supplied catalog, photos, exact footer credit and Soft Luxury design. PREVIEW.html is a visual reference only. No real payments, messages, deliveries or personal details. Do not publish, purchase services or request secrets in chat.
+
+If you can edit the project, create files directly, install dependencies, run tests and fix failures. Start the local demo, check the browser at phone and desktop sizes, and tell me the exact local URL and how to sign in privately. Update the checklist with evidence. If you cannot access files or run commands, output complete files grouped by path in manageable batches, beginning with a runnable setup. State what remains untested. End each batch with a precise continuation point. Do not claim you edited or tested anything you could not access. Explain any steps I must do in simple language. I am a beginner.
+
+
+===== FILE INSTRUCTIONS.md =====
+
+# Build requirements for any coding assistant
+
+1. Read the README, plans, design system, content, schemas, API and tests. Keep existing work and local images. Use the checklist as a handoff log. For conflicts follow current user decisions first, then these requirements, then API and schema, then page plans. Flag material inconsistencies.
+2. Work in a single repository with client/ and server/. Use strict TypeScript, React, Vite, Express and MongoDB. Use a supported Node LTS version compatible with all packages. Pin it across hosts and commit each lockfile. Keep setup simple. No paid integration may be essential for local testing.
+3. Implement real persistence during the demo, server-validated inventory, role checks and an order lifecycle. Only admin and user are stored roles. A guest has no account. Exactly one administrator. No hardcoded account, public admin signup, registration role picker or hidden client-side bypass.
+4. All transactions are simulations, including COD. Explicit consent is mandatory. Never request a real payment credential, OTP, account number or money. Do not initiate external delivery, payment or email. Provide an onscreen printable order receipt. Insist on fictional classroom inputs. Never commit credentials.
+5. Use the supplied photos and actual seed files. No remote hotlinks, misleading endorsements, fabricated reviews or unavailable service promises. Make the school context visible. Follow resources/website-content.md for text. Every route including errors, checkout and admin must have the credit “Made with ♡ by Jen B. Opeso and Groupmates” and © 2026 MÉLORA Beauty. All rights reserved.
+6. Style every interactive state. Implement desktop, touch, keyboard, reduced motion, accessible dialog focus, form errors and empty results. No dummy links, inert controls, permanent loaders or abandoned code. For missing optional configuration offer a working local alternative and explain the limit.
+7. Run resources/verify-kit.py if Python is available. Also implement a Node equivalent for setup. Test against an isolated database. Record actual results, changed files, remaining work and commands. Never count writing a plan as implementation. Never deploy, incur charges or transmit secrets as part of the build.
+
+
+===== FILE README.md =====
+
+# MÉLORA Beauty
+*Your Beauty, Softly Elevated.*
+
+A Philippine classroom storefront for exploring cosmetics and practicing order management. Built around a 24-item demo assortment. The accent belongs in the wordmark and visible brand name. Use ASCII melora for file names, identifiers and URLs.
+
+| Start with | Purpose |
+| --- | --- |
+| START-HERE.md and PREVIEW.html | First run and offline catalog reference |
+| MASTER-PROMPT.txt and INSTRUCTIONS.md | Handoff to a coding assistant |
+| AI-BRIEF.txt | Combined text copy for chat tools |
+| design-system.md and logo-prompt.txt | Visual rules and logo generation brief |
+| client/client-plan.md and client/public/images | Interface specification and local photos |
+| server/server-plan.md, database-schema.md and api-documentation.md | Business rules, collections and HTTP contract |
+| server/seeds | UTF-8 JSON arrays for the seed script |
+| resources | Approved sample copy, sources and test scenarios |
+| development-checklist.md | Implementation progress and acceptance |
+| server/deployment.md and client/deployment.md | Hosting steps after implementation |
+
+Browser → React + Vite → /api via same-origin proxy → Express → Mongoose → MongoDB. The same client reads bundled photos directly from /images. Optional Cloudinary handles new admin uploads on a hosted server. Two self-contained npm projects share one Git repository. The root scripts coordinate them locally. Separate lockfiles let each host install only its own dependencies.
+
+The catalog combines fictional house products and two third-party examples. All pricing, order totals, stock and availability are classroom examples. No brand affiliation is implied. Use the source register before replacing any photos. The kit includes a reference preview and data checker. It does not include the implemented MERN application or live hosting.
+
+
+===== FILE development-checklist.md =====
+
+# Implementation checklist
+
+This checklist tracks the full application. The included offline preview is separate. Tick an item only after implementation and verification. At every checkpoint record the files changed, commands run, outcome and first remaining task.
+
+## 1. Foundation
+
+- [ ] Inspect existing files, verify all seed records and image paths, preserve the reference preview.
+- [ ] Add independent npm manifests, lockfiles, TypeScript configuration, root scripts, Git exclusions and env validation.
+- [ ] Start Vite and Express locally. Verify /api/health through the proxy and the first-run setup on a clean checkout.
+
+## 2. Data and identity
+
+- [ ] Create indexes and transaction-capable database. Seed twice without duplicates or overwritten edits.
+- [ ] Implement sessions, anonymous CSRF, signup, login, logout, user ownership and exactly one admin.
+- [ ] Test unauthorized API access, invalid inputs, rate limits and hidden secrets.
+
+## 3. Storefront
+
+- [ ] Build the shared shell with supplied type, colors, mobile menu and exact footer credit.
+- [ ] Implement hero, featured rail, categories, editorial, how-to guide, story, help and policy routes.
+- [ ] Connect search, filter, sort, URL state, suggestions, pagination, quick view and product gallery.
+- [ ] Verify shades, unavailable options, wishlist, comparison, recommendations and recent items.
+
+## 4. Ordering
+
+- [ ] Implement bag persistence, Buy Now, totals, voucher rules, shipping progress and pickup.
+- [ ] Add address selectors, manual entry, warning and three simulated methods. Check keyboard interaction.
+- [ ] Test atomic stock changes, idempotent submit, timeout recovery, cancellation and tracking.
+- [ ] Add printable receipt, account history, review eligibility and contact submission.
+
+## 5. Management
+
+- [ ] Verify dashboard figures and low-stock table against stored data.
+- [ ] Demonstrate category, product, upload, inventory, featured, voucher, settings and banner changes on the live client.
+- [ ] Verify order transitions, inquiry resolution, review moderation and audit history.
+
+## 6. Handoff
+
+- [ ] Run typecheck, lint, unit, integration, accessibility, browser tests and production builds. Record actual failures as well as passes.
+- [ ] Complete the classroom rehearsal in resources/testing-guide.md on a phone and desktop.
+- [ ] Update README and deployment guides to match implemented scripts. Report precise local startup steps, temporary account access, limitations and next actions.
+- [ ] Only when separately authorized, deploy and repeat the production tests. Remove private data after grading.
+
+## Session log
+
+| Date | Phase | Changed paths | Checks and results | Next action |
+| --- | --- | --- | --- | --- |
+| Initial kit | Planning | Plans, content, seed files, images and offline preview | Full application still to build | Start phase 1 |
+
+
+===== FILE design-system.md =====
+
+# Soft Luxury • Design system
+
+Use PREVIEW.html to judge the proportion of photography, ivory space, type and controls. Expand it into the complete experience in client/client-plan.md. Keep the identity original.
+
+| CSS token | Color | Role |
+| --- | --- | --- |
+| --ivory | #FAF7F2 | Page canvas and inverse type |
+| --blush | #EBCBC8 | Editorial panels and selected fills |
+| --rose | #C88F91 | Decorative heart and soft accents |
+| --gold | #C6A46C | Fine dividers and monogram details |
+| --ink | #3D2926 | Body, primary action and footer |
+| --paper | #FFFFFF | Forms, cards, drawers |
+| --wine | #80414A | Focus ring, emphasis and links |
+| --error | #952735 | Error icon, message and border |
+| --success | #27543F | Confirmation with icon and text |
+
+Use ink on light surfaces. Reserve light rose and gold for decoration. Give links an underline or distinct shape. Check text contrast at 4.5:1 and control boundaries at 3:1. Never communicate status with color alone.
+
+## Type, dimensions and photography
+
+- Locally bundle Cormorant Garamond 500/600 italic and normal for display and DM Sans 400/500/600 for text via Fontsource. Fallbacks Georgia and Arial. Include É and ₱ glyphs or a system fallback. Keep font notices.
+- Wordmark 30–40 px, letter spacing .12em, BEAUTY 10–12 px at .42em. H1 clamp(44px,6vw,94px), line height 1.04. H2 32–56 px, product titles 20–24 px, body 16/25 px, labels 13/18 px, inputs at least 16 px. Use tabular figures in totals.
+- Use a 4 px base with spacing 8, 12, 16, 24, 32, 48, 64, 96. Center content within 1440 px. Side gutters 5vw with a 16 px floor. Use 12 columns desktop, 8 tablet, 4 mobile. Sections 80–112 px apart desktop and 40–64 px mobile. Prefer open layouts with thin rules over repeated boxes.
+- Full-width hero, copy 44%, photo 56%. Text left and one italic line. Make height content-driven (aim 520–660 px). Below 760 px move image above copy. Keep key products visible. Catalog photos use 4:5 frames. Check cropping individually, use contain on a matching neutral canvas if edges cut through a product. Provide zoom with full image.
+
+## Interaction specifications
+
+| Component | Behavior and finish |
+| --- | --- |
+| Navigation | Ivory surface, thin bottom rule. After scrolling use 94% opaque ivory and 12 px backdrop blur with solid fallback. Underline active route. |
+| Buttons | Pill primary in ink with ivory type, 48 px high. Hover wine, press down 1 px, busy spinner plus verb, disabled muted with visible reason. Secondary outline and quiet text link. |
+| Fields | Persistent label, paper fill, 1 px warm gray border, 12 px radius, 48 px height. Show help below. Error border plus specific text linked by aria-describedby. |
+| Dropdown | Rounded trigger, selected text, chevron rotates when open. Same width paper list, 12 px corners, max height 280 px, scroll, checked current option, blush highlight on hover/active, muted disabled choices. Use accessible headless controls. Support typing, arrows, Enter, Escape, outside click and focus restoration. |
+| Checkboxes and radios | 20 px custom outline inside 44 px label target. Checked state uses ink fill and contrasting tick or center. Preserve native semantics and visible keyboard focus. |
+| Shades | Color disk 24 px in 44 px radio target with name. Double ring plus check for selection, diagonal slash and “Sold out” for unavailable. Name announced on selection. |
+| Quantity and ranges | Minus, numeric field, plus in a single bordered unit. Announce min/max. Price range has editable min/max numbers and formatted ₱ summary. |
+| Product cards | Borderless with aligned captions. Hover/focus offers quick view and optional second image. Always show touch alternative. Saved heart state uses label and aria-pressed. |
+| Drawers and dialogs | Drawer width min(440px,100vw). Dialog max 880 px. Use a dim overlay, title, close control, trapped focus, scroll lock and focus return. Ask before discarding edited data. |
+| Notices | Quiet inline help. Toast with polite live region, action and dismiss. Critical errors persist. Order confirmation stays on page. Skeleton blocks match final sizes. |
+| Admin | Same colors and typography. Sticky table headings, sortable buttons, text status pills and confirmation dialogs. Replace wide tables with labeled stacks on phone. Use text equivalents for charts. |
+
+Use 160 ms feedback, 260 ms drawer transitions and 420 ms crossfades. Animate opacity and transform. The footer heart scales gently 1 → 1.12 → 1 twice, then rests. Disable movement and auto-advance with prefers-reduced-motion. Use a 3 px wine focus outline with offset, ivory on dark backgrounds. Design for tab order, 200% zoom and 320 px phones. Never hide an important action until hover.
+
+
+===== FILE client/client-plan.md =====
+
+# Client implementation • MÉLORA Beauty
+
+## 1. Scaffold and wire up
+
+From client/, initialize a strict React + Vite TypeScript project without overwriting public/, .env.example or these plans. Use React Router, TanStack Query for remote data, Zustand for the local bag and preferences, React Hook Form with Zod, Tailwind CSS with its Vite plugin, Motion, Swiper, Lucide React, Radix primitives and Recharts. Install compatible releases together, type-check and lock them. Use Vitest, Testing Library, axe and Playwright. Keep fonts local.
+
+| Target path inside client/ | Responsibility |
+| --- | --- |
+| index.html, vite.config.ts, tsconfig.json, package.json, package-lock.json, vercel.json | Entry, build, proxy and scripts |
+| public/images/{banners,categories,lifestyle,products,showcase}/ | Preserve all supplied images |
+| src/main.tsx, app/{router,providers,guards}.tsx | Query provider, error boundary, lazy routes and role redirects |
+| src/styles/{tokens,base,motion}.css | Design tokens, typography, responsive states |
+| src/components/layout/{Header,Footer,MobileMenu,Announcement}.tsx | Shared shell |
+| src/components/ui/ | Button, Field, Select, Combobox, RadioGroup, Checkbox, Stepper, Drawer, Modal, Toast, Skeleton, Tabs, Table, ErrorState |
+| src/features/home/ | Hero, CategoryShelf, FeaturedRail, Editorial, OrderGuide |
+| src/features/catalog/ | Search, Filters, ProductCard, QuickView, Gallery, VariantPicker, Compare |
+| src/features/bag/ and src/features/checkout/ | BagDrawer, BagPage, AddressFields, Quote, PaymentChoice, SimulationDialog, Receipt |
+| src/features/account/ and src/features/help/ | Auth, Preferences, Orders, Tracker, Wishlist, FAQ, Contact, Policy |
+| src/features/admin/ | AdminShell, Metrics, CatalogEditor, StockTable, OrderQueue, VoucherEditor, ContentEditor, Inbox, ReviewQueue |
+| src/lib/{api,money,validation,images}.ts and src/stores/ | Typed HTTP, formatters, local state and migrations |
+| src/pages/, src/tests/, e2e/ | Page composition, component tests and user journeys |
+
+Create dev, build, lint, typecheck, test and test:e2e scripts. Vite proxies /api to DEV_API_TARGET without stripping /api. Build scripts must catch type errors. All browser calls use /api. Use credentials same-origin. Obtain a CSRF token via GET /auth/session before mutations. Refresh on login/logout. Send X-CSRF-Token and JSON content type, except FormData uploads. Treat 401 as a prompt to log in again, preserving the local bag. Do not retry order submission automatically with a new key.
+
+## 2. Page map
+
+| Route | What a visitor must be able to do |
+| --- | --- |
+| / | Navigate the hero, categories, featured collection, editorial picks, order guide and FAQ |
+| /shop | Search, sort, filter, compare and paginate with shareable query strings |
+| /product/:slug | Inspect photos, choose a variant, change quantity, save, add, buy now and read reviews |
+| /wishlist and /compare | Remove items, select a variant and move to bag. Compare 2–3 items by price, finish, size, shades and stock |
+| /cart and /checkout | Edit items, quote vouchers and shipping, check out as guest or user |
+| /confirmation | Show the returned receipt, print, copy reference or track. On refresh without receipt offer lookup |
+| /track | Look up progress with reference and email submitted in the body |
+| /login and /register | Sign in or register. Return to the previous safe internal route. Redirect admin to /admin |
+| /account and /account/orders/:reference | View own history, status and receipt. Submit reviews on completed purchases |
+| /preferences | Clear recent items, favorites, comparison list and bag separately, with confirmation |
+| /about, /how-to-order, /faq, /contact | Read the group story, use interactive steps, expand answers and submit inquiries |
+| /policies/:slug | privacy, terms, shipping, returns. Unknown slugs use the 404 page |
+| /admin and /admin/:section | Role-gated management workspace below |
+| * | Branded 404 with Home and Browse links |
+
+Use resources/website-content.md verbatim for credits, simulation copy and initial hero text. Each route sets a relevant title, restores scroll appropriately and moves keyboard focus to the main heading after navigation. Add skip link and back-to-top control.
+
+## 3. Experience and data flow
+
+1. Load public settings, categories, session and the initial product query. Display a narrow school notice and sticky header with centered wordmark, Shop mega menu, Our Story, search, favorites, account and bag count. Open menu by click or keyboard. On mobile provide a labeled menu drawer.
+2. Build a manual three-slide, swipeable hero with count and arrows. Load the first banner eagerly, others lazily. The CTA changes both URL and active category. Below it show category photos, a draggable featured rail with visible arrows, “On the vanity”, why shop here, an interactive how-to guide, FAQs, then footer. Prefer actual completed-order rankings for a separate bestseller rail. Hide it when empty.
+3. Search as the visitor types after 250 ms. Cancel stale requests, show up to five suggestions with thumbnail and price. Arrow keys traverse, Enter selects and Escape closes. Submit the full search on Enter without selection. Keep filters in URL, reset page to 1 on changes, preserve Back behavior. Show product count, removable filter chips, reset and mobile filter sheet with Apply. Default 12 per page, four columns on desktop, three on tablet and two on phones.
+4. Use cards with image, brand, title, price, swatches, saved heart, quick view and stock label. Quick view and detail share variant state logic. First gallery photo is illustrative, second is a texture or category study. Give each accurate alt text. Zoom opens original image. No fictitious ingredients or SPF claims. Show type, finish, size, usage copy, inventory, approved reviews and same-category recommendations, excluding the current item. Store up to eight recently viewed slugs.
+5. Multi-option items require a deliberate choice. A single option can default. Swatches set SKU and stock, update the spoken label and clamp quantity to min(10, stock). Unavailable variants stay visible. Buy Now starts a separate single-line checkout without erasing the bag. Add to Bag merges identical SKUs and opens the drawer. Expose undo removal.
+6. Persist only versioned local arrays of SKUs/quantities or product slugs. Reconcile with live data on startup and before checkout. Flag archived and changed items visibly. Keep receipt, token, address and contact data out of persistent browser storage. Clear protected query data on logout.
+
+## 4. Checkout
+
+- Step 1 reviews the bag. Quote again after quantity, voucher or fulfillment changes. Format centavos / 100 with Intl.NumberFormat for en-PH and PHP. Show separate subtotal, savings, shipping, total and free-delivery progress. Pickup hides progress.
+- Step 2 collects fictional name, email and Philippine mobile. Delivery adds region, province, city or municipality, barangay, street and postal code. Use searchable dependent selects from /locations. Clear all children when a parent changes. Include an “Other” path with validated text at each level and handle NCR without a province. Pickup clears delivery fields.
+- Step 3 presents COD, GCash and card as simulation tiles. No real payment fields, QR codes or provider redirects. Show a review screen with edit links. Require a dialog with the exact warning and unchecked acknowledgment every time. Cancel preserves inputs.
+- Generate a UUID for a submission attempt. On timeout keep the same key for identical retries. If the payload changes request a fresh quote and create a new key. Disable while submitting. For a changed quote require renewed confirmation. For a stock error offer to adjust quantities. Clear purchased bag lines only after success. Display printable receipt and timeline. A tracker should reveal status, dates and total only.
+
+## 5. Admin workspace
+
+Use a sidebar on large screens, labeled drawer on phones and the shared footer. Every form has edit, validation, cancel, save, busy, failure and success states. Show unsaved-change warnings. Invalidate affected lists and details on success.
+
+| Section | Controls and verification |
+| --- | --- |
+| Overview | Date filter, completed demo value, orders by status, top SKUs, stock ≤5, accessible chart and equivalent table. Verify against orders |
+| products, categories | Search, create, edit, archive, restore, preview, set featured, manage size, finish, description, image order, colors, immutable SKU and stock. Refuse category archival with active products |
+| inventory | List by SKU, filter low or empty, adjust stock with reason and refresh on version conflicts |
+| orders | Filter by reference, date and status. Open details, reveal fictional contact only there, show history, allow legal next actions only. Confirm cancellation |
+| vouchers | Create, edit, deactivate and restore. Show sample totals and limits before saving |
+| content | Manage banner image, copy, internal CTA, announcement, featured products and approved contacts. Keep school notice, footer and simulation immutable |
+| inquiries, reviews | Read and mark inquiries resolved, approve or reject reviews. Display pending counts. No outbound email |
+
+Run the tests in resources/testing-guide.md. Check first and last tab stops, all images, labels, deep links and reloads. Resolve errors before recording completion.
+
+
+===== FILE server/server-plan.md =====
+
+# Server and repository build plan
+
+## Bootstrap
+
+Build two independent npm packages under one private root package. Avoid imports outside each hosting root. Use strict TypeScript, Node LTS, Express, Mongoose, Zod, argon2, express-session with connect-mongo, helmet, express-rate-limit, multer, sharp, cloudinary, dotenv and structured logging with redaction. Development tools include tsx, Vitest, Supertest and mongodb-memory-server. Use a transaction-capable MongoDB replica set for tests and local demos. Lock all direct and transitive versions.
+
+| Path | Contents |
+| --- | --- |
+| /package.json, /scripts/setup.mjs, /scripts/dev.mjs, /scripts/verify.mjs | Cross-platform orchestration, demo setup and seed validation |
+| server/package.json, package-lock.json, tsconfig.json | npm scripts and build output dist/ |
+| server/seeds/{products,categories,vouchers}.json | Supplied data. Keep outside dist and resolve from server working directory |
+| server/src/index.ts, app.ts | Database startup, shutdown, HTTP listener and testable Express factory |
+| src/config/{env,db,session}.ts | Validated settings and database lifecycle |
+| src/middleware/ | requestId, session, csrf, requireUser, requireAdmin, validate, limits, errors |
+| src/modules/{auth,catalog,orders,vouchers,reviews,inquiries,content,media,analytics,locations}/ | Each module owns model, schema, service, controller and router as needed |
+| src/lib/{money,reference,redact,errors}.ts | Pure calculations, random identifiers, logging and error helpers |
+| src/scripts/{seed,admin}.ts | Safe repeatable initialization and interactive administrator setup |
+| src/data/locations.json | Explicit classroom examples and selector hierarchy |
+| tests/{unit,integration,fixtures}/ | Pricing, permissions, inventory races and API tests |
+
+Paths beginning src/ in this table are relative to server/. Compile to dist/index.js with a compatible module format. Provide dev, build, start, typecheck, lint, test, seed and admin scripts. Use process.env.PORT on 0.0.0.0 in hosting, loopback only in local memory mode. Use graceful shutdown for HTTP, MongoDB and the ephemeral replica set.
+
+1. Root npm run setup invokes Node scripts without preinstalled third-party modules. Check Node, install both packages via npm ci with matching lockfiles, create missing local env files from examples, generate a cryptographically random 32-byte session secret locally and verify seed relationships and asset paths. Never overwrite an existing .env. Use npm install during initial lockfile creation.
+2. Root npm run dev starts both package dev scripts, prefixes output, handles Ctrl+C and prints local addresses. In development only, DB_MODE=memory creates a single-member MongoMemoryReplSet with wiredTiger. Seed after indexes exist. Generate a random disposable admin password and show once in the local terminal only. Never write that password to logs. Explain the first-use download and reset on shutdown. If download fails, explain how to switch to Atlas. Never silently fall back to memory in production.
+3. DB_MODE=atlas requires MONGODB_URI. Production requires https CLIENT_ORIGIN and a strong SESSION_SECRET. With SEED_ON_START=true run idempotent initial insertions. Initial admin creation requires private ADMIN_EMAIL and ADMIN_PASSWORD if none exists. Remove bootstrap values after creation. Later runs preserve credentials. No default password and no public setup route.
+4. Root npm test runs both suites. Root npm run build checks types, lint and both builds. Root npm run test:e2e launches test-only services with isolated data and Playwright. Never run tests against hosted data.
+
+## Business rules
+
+- Categories, product slugs and SKUs are stable. Load categories before products. Validate all JSON with the same schemas used by admin routes. Match category by slug. Seed via upsert with $setOnInsert and unique indexes. Repeat without resetting stock, voucher state, uploaded photos, approvals or settings. Initialize home copy from resources/website-content.md and use the three local banner paths. Store no fake testimonials.
+- Include a small labeled practice location tree with “Region X → Misamis Oriental → Manticao → Poblacion” and “Region X → Misamis Oriental → Naawan → Poblacion”. Support other Philippine addresses by manual entry at any level. Never represent the preset list as nationwide coverage. Reject inconsistent known parent-child pairs. Use the same validators for the frontend and server.
+- Keep checkout amounts as safe integers in centavos. Merge duplicate SKU rows before checking limits. Require 1–24 distinct active SKUs, 1–10 units per SKU. Fetch current prices and verify category, item and variant availability. A bag does not reserve inventory.
+- subtotal = sum(unit price × qty). Shipping is zero for pickup or subtotal ≥150000, otherwise 8500. Normalize a single voucher by trimming and uppercasing. GLOW10 gives 10% at 100000 or higher, capped at 20000. PETAL50 takes 5000 off at 50000 or higher. Round percentages down to whole centavos. Discount = min(raw discount, cap, subtotal). Total = subtotal − discount + shipping. Reject invalid, inactive or below-minimum codes with reasons. No stacking. Display sales as demo amounts.
+- Return a short-lived quote identifier bound to session, sorted cart, item prices, voucher, fulfillment and totals. Store a digest and expiry in quotes. At submit, check idempotency first, verify quote ownership and expiry, recompute and compare. Never accept client totals. On differences send 409 and a new quote if possible. Require simulationAccepted exactly true, a method from cod, gcash, card and no payment fields.
+- Inside one MongoDB transaction recheck current records, update each SKU in sorted order using one $elemMatch on sku and stock ≥ qty, positional decrement and version increment. If any update fails abort all writes. Create an immutable line snapshot, unique reference, order and initial history. Mark quote consumed. Retry transient transaction failures safely. On duplicate idempotency key compare request hashes and return original response only for the same payload and session. Never subtract stock twice.
+- Delivery path is placed → confirmed → dispatched → completed. Pickup is placed → confirmed → ready → completed. Both may move from placed or confirmed to cancelled. Validate source state and version in a conditional update. Restore each cancelled line once within the same transaction, including archived products. Retain SKUs referenced by orders. Completed and cancelled are terminal.
+- Only completed orders count toward revenue and bestseller rankings. Sum recorded totals including shipping for overview, group line quantities by SKU for ranking, exclude cancelled orders. Group dates in Asia/Manila and store UTC timestamps. Only signed-in purchasers of a completed item can submit one review per product. Public reads show approved reviews only.
+- Inquiries create a dashboard entry. No email integration needed. Provide printable receipts, in-app statuses and copyable references. Keep payment simulation enabled in every environment.
+
+## Protection and operations
+
+Use opaque server sessions in MongoDB. Regenerate on login and registration, destroy on logout, invalidate on password changes. Use HttpOnly, SameSite=Lax, Path=/ and Secure in HTTPS hosting. No Domain attribute. Set proxy trust to the verified hosting proxy configuration. Disable caching for session and private responses, including the Vercel proxy. Return a session-bound random CSRF token, rotate with sessions, require it plus an exact allowed Origin on mutations. Never allow wildcard credentials. Use HTTPS and the same-origin proxy in deployment.
+
+Hash passwords with Argon2id. Use generic authentication failures. Limit login and guest tracking (start at 5 failed requests per 15 minutes per IP and identifier), registration, inquiry, upload and checkout traffic. Use an appropriate shared limit store when scaling. Limit JSON to 64 KB, validate allowlisted fields, cap pagination, escape search input, render text without HTML and reject untrusted query operators. Validate user ownership server-side on every private read. Log request IDs, status and timing only. Redact all cookies, tokens, contacts and secrets. Provide generic public errors with private diagnostics.
+
+Admin photo uploads accept one JPEG, PNG or WebP up to 4 MB. Check actual bytes and decoded dimensions, limit pixels, re-encode with sharp to strip metadata, randomize filenames. With CLOUDINARY_URL configured upload through the server and return the secure asset URL. Without it persist normalized images up to 1 MB in MongoDB media, serve by ID with the correct MIME and nosniff. Support existing local files by validated path. Never write hosted files to the service filesystem. Reject arbitrary remote URLs.
+
+After assessment the group should remove hosted practice data, revoke secrets and stop services. Keep images and source code in the private project. Document recovery steps for failed migrations and create a backup before any destructive maintenance.
+
+
+===== FILE server/database-schema.md =====
+
+# MongoDB data dictionary
+
+Use Mongoose collections below. Every application document has _id ObjectId, createdAt and updatedAt UTC Date, plus a nonnegative integer version for conditional edits. Sessions follow the store format. Required unless marked ?. “string[]” means an array. “ref” means an ObjectId reference. Keep slugs in lowercase ASCII. Never use binary floating point for money.
+
+| Collection | Fields and embedded structures | Indexes and constraints |
+| --- | --- | --- |
+| users | name string, email normalized string, passwordHash private string, role admin or user, active boolean | unique email, unique partial role where role=admin. Registration always sets user |
+| sessions | _id opaque session ID, session serialized data with userId?, csrf and anonymous scope, expires Date | TTL on expires. Check expiry at read time |
+| categories | slug, name, image path strings, sort integer, active boolean | unique slug, active + sort |
+| products | slug, name, brand, category (category slug), kind, size, finish, description, alt strings, priceCentavos integer, images string[], variants Variant[], featured and active booleans | unique slug, unique multikey variants.sku, category + active + priceCentavos, featured + active. Check duplicate SKUs within a document in application code |
+| vouchers | code uppercase string, kind percent or fixed, value integer, minCentavos and capCentavos integers, active boolean | unique code. Percent 1–100, fixed in centavos, positive cap |
+| quotes | tokenHash, scopeHash, cartDigest strings, totals Totals, expiresAt Date, consumed boolean | unique tokenHash, TTL on expiresAt after 10 min lifetime. Check expiry independently |
+| orders | reference string, userId? ref users, scopeHash, idempotencyKey, payloadHash strings, customer Customer, fulfillment delivery or pickup, address? Address, method cod/gcash/card, simulated true, acceptedAt Date, items Line[], voucherCode? string, totals Totals, status string, history Event[] | unique reference, unique (scopeHash,idempotencyKey), userId + createdAt desc, status + updatedAt desc |
+| reviews | productSlug string, userId ref users, orderId ref orders, rating integer 1–5, text string, status pending/approved/rejected | unique (productSlug,userId), productSlug + status |
+| inquiries | reference, name, email, message strings, status open/resolved | unique reference, status + createdAt |
+| settings | key home, announcement string, banners Banner[], contacts {email?,phone?,location?,socials?} | unique key. One home record. Fixed footer and warning live in application code |
+| media | mime string, bytes Buffer, alt string, uploadedBy ref users | _id. Serve images separately, exclude bytes from lists |
+| audit | actor ref users, action, target, reason strings, changes limited to business fields | target + createdAt, actor + createdAt. Append-only, no secrets or customer details |
+
+## Embedded records
+
+- Variant — sku immutable string, label string, hex string matching #RRGGBB or null, stock integer 0–99999. Prefer active=false to retire a variant. Missing active defaults true. Low stock is 1–5, sold out is 0.
+- Customer — name 2–80 characters, email normalized ≤254, mobile stored as +639 followed by nine digits. Accept 09 plus nine digits or the normalized format.
+- Address — region, province (nullable for NCR), city, barangay, street and postalCode strings. Postal code exactly four digits. Other fields 1–120 characters. No delivery data on pickup.
+- Line — productSlug, name, brand, sku, label, image strings, unitCentavos, qty and lineCentavos integers. Snapshot at checkout, never update after catalog changes.
+- Totals — subtotalCentavos, discountCentavos, shippingCentavos, totalCentavos nonnegative integers. Currency PHP.
+- Event — status, at UTC Date, actorId? ref users and optional internal reason. Guest lookup excludes actors and notes.
+- Banner — image path, alt, eyebrow, heading, body, cta and href strings. Limit to internal /shop or /product paths. Reject protocol-relative links. Require 1–5 banners.
+- In catalog and voucher inputs enforce bounded integers, price 1–10000000 centavos, nonempty trimmed labels, 1–24 variants per product and 1–8 images. Cap titles at 100 and descriptions at 1500 characters.
+
+## Relationships and lifecycle
+
+One category contains many products. A product embeds many variants. An order has one optional account and many line snapshots. Guest orders remain guest records even if an account later uses that email. A signed-in purchaser may review several distinct products. An admin can have many audit events. Queries on slugs must preserve the historical slug. Do not hard-delete sold items or disable the last admin.
+
+Seed shapes match the three JSON files. Example SKU MB01-01 refers to Tea Rose in rose-letter-lipstick. Seed categories first, resolve all product categories, validate every image path during local setup, create indexes before accepting traffic, then insert only missing records. Keep session and quote expiry indexes separate from order storage. Delivery fees, low stock thresholds and immutable demo notices are code-level settings.
+
+
+===== FILE server/api-documentation.md =====
+
+# HTTP contract • v1
+
+Use base /api. All paths below are relative. Return JSON except image reads. Dates use ISO 8601 UTC. Return {data: value} or {data: [...], meta: {page,limit,total,pages}}. Default page 1, limit 12, maximum 50. Lists have stable ordering with a slug or ID tie-breaker. Use status 200 for reads, updates and replays, 201 for creates. No private response caching.
+
+All browser mutations require same-origin session cookie, exact Origin and X-CSRF-Token from GET /auth/session. JSON inputs reject unknown keys. Limit strings and validate IDs. Only admin routes expose customer details beyond the owner’s receipt. Never serialize internal password hashes, tokens other than the CSRF and quote tokens, session IDs, order hashes or private notes.
+
+## Public and session endpoints
+
+| Method and path | Input | Success data |
+| --- | --- | --- |
+| GET /health | none | {ok:true,db:"ready"} after indexes and seed. Otherwise 503 |
+| GET /auth/session | cookie optional | {user:null or {id,name,email,role},csrfToken} |
+| POST /auth/register | name,email,password (12–128 chars) | New user session plus rotated csrfToken. No role input |
+| POST /auth/login | email,password | Session as above |
+| POST /auth/logout | empty object | {signedOut:true}. Re-fetch session |
+| GET /settings | none | Announcement, banners, approved contacts |
+| GET /categories | none | Active categories ordered by sort |
+| GET /locations | none | {regions:[{name,provinces:[{name,cities:[{name,barangays}]}]}],allowManual:true} |
+| GET /products | q,category,kind,brand,shade,minCentavos,maxCentavos,inStock,featured,sort,page,limit,slugs | Active product array using seed shape. Search name, brand, kind and shade. slugs is a comma list of up to 24. sort is featured, price-asc, price-desc, newest or bestsellers |
+| GET /products/:slug | slug | Active product plus rating average and count. Null average with zero reviews |
+| GET /products/:slug/reviews | page,limit | Approved rating, text, date. No author email |
+| POST /quotes | items[{sku,qty}],fulfillment,voucherCode? | {quoteToken,expiresAt,items,totals,remainingForFreeShippingCentavos} |
+| POST /orders | See example. Required Idempotency-Key UUID | {reference,status,simulated,items,totals,fulfillment,method,history,createdAt} |
+| POST /orders/track | reference,email | {reference,status,fulfillment,history:[{status,at}],totalCentavos}. Same 404 for either mismatch |
+| POST /inquiries | name,email,message (10–1500 chars) | {reference,status:"open"} |
+| GET /media/:id | image id | Validated normalized image bytes |
+
+## Signed-in users
+
+| Method and path | Input | Success data |
+| --- | --- | --- |
+| GET /me/orders | page,limit | Own references, dates, totals and statuses |
+| GET /me/orders/:reference | own reference | Receipt with own items and history. 404 for any other owner |
+| POST /products/:slug/reviews | orderReference,rating,text (5–800 chars) | {id,status:"pending"} after ownership, completion and duplicate checks |
+
+## Administrator only
+
+All list endpoints take page, limit and simple allowlisted filters. For changes to existing documents require version in the body. Increment version on success and return the updated record. Archive with active=false. Never expose hard delete for orders or products. Audit administrator changes. Expand each table row into the methods shown.
+
+| Method and path | Input → output |
+| --- | --- |
+| GET /admin/metrics | from,to as Manila calendar dates → {completedValueCentavos,orderCounts,topSkus,byDay,lowStockCount} |
+| GET /admin/products and GET /admin/products/:slug | q,category,active → full products including archived and versions, or one record |
+| POST /admin/products and PATCH /admin/products/:slug | Full product on create, changed allowed fields on edit → product. Use inventory endpoint for existing stock. Preserve existing SKU strings |
+| GET /admin/categories, POST /admin/categories, PATCH /admin/categories/:slug | Category list or category shape → list or single record |
+| GET /admin/inventory | lowOnly,q → rows with productSlug,sku,label,stock,productVersion |
+| PATCH /admin/inventory/:sku | stock,version,reason → updated row and version |
+| GET /admin/orders and GET /admin/orders/:reference | status,from,to,q → summary list or full order |
+| PATCH /admin/orders/:reference/status | status,version,reason? (required for cancellation) → updated order with history |
+| GET /admin/vouchers, POST /admin/vouchers, PATCH /admin/vouchers/:code | Voucher list or voucher shape → list or single record. Code immutable |
+| GET /admin/settings and PATCH /admin/settings | Current settings or changed announcement,banners,contacts → settings with version |
+| POST /admin/media | multipart fields file and alt → {url,alt} |
+| GET /admin/inquiries and PATCH /admin/inquiries/:id | status filter or status,version → inbox or updated record |
+| GET /admin/reviews and PATCH /admin/reviews/:id | status filter or status,version → review list or moderated record |
+
+## Worked checkout
+
+First call GET /api/auth/session and retain its cookie. Add the returned token to X-CSRF-Token. POST /api/quotes with
+
+```json
+{"items":[{"sku":"MB01-01","qty":2}],"fulfillment":"delivery","voucherCode":"PETAL50"}
+```
+
+Expected monetary fields in data.totals
+
+```json
+{"subtotalCentavos":79000,"discountCentavos":5000,"shippingCentavos":8500,"totalCentavos":82500}
+```
+
+POST /api/orders with a fresh Idempotency-Key such as 6ffb689f-38cb-45dd-97a3-b399ce61897d. Substitute the quote token and use fictional data only.
+
+```json
+{
+  "quoteToken":"use-returned-token",
+  "items":[{"sku":"MB01-01","qty":2}],
+  "fulfillment":"delivery",
+  "voucherCode":"PETAL50",
+  "customer":{"name":"Demo Student","email":"guest@example.com","mobile":"09000000000"},
+  "address":{"region":"Region X","province":"Misamis Oriental","city":"Manticao","barangay":"Poblacion","street":"Demo Street 1","postalCode":"0000"},
+  "method":"gcash",
+  "simulationAccepted":true
+}
+```
+
+Illustrative response excerpt
+
+```json
+{"data":{"reference":"MLR-5F927B8436ADA92C5C901CCD7ABE43F2","status":"placed","simulated":true,"totals":{"subtotalCentavos":79000,"discountCentavos":5000,"shippingCentavos":8500,"totalCentavos":82500}}}
+```
+
+Generate references using at least 16 random bytes in production builds of the demo. Track with POST /api/orders/track and the returned reference plus guest@example.com. For pickup omit address and expect 74000. To confirm an order as admin PATCH /api/admin/orders/{reference}/status with {"status":"confirmed","version":0} using the actual current version.
+
+## Errors
+
+```json
+{"error":{"code":"STOCK_CHANGED","message":"Review the quantity in your bag.","fields":{"items.0.qty":"Only one left."},"requestId":"req-demo"}}
+```
+
+400 malformed JSON, 401 sign-in needed, 403 forbidden or invalid CSRF, 404 missing or inaccessible, 409 stock/version/quote/idempotency conflict, 413 oversized, 415 unsupported upload, 422 invalid fields or voucher, 429 rate limit with Retry-After, 500 unexpected, 503 database unavailable. Return field errors on 422. Keep responses free of stacks, raw database errors and contact details. Use QUOTE_CHANGED, QUOTE_EXPIRED, STOCK_CHANGED, INVALID_TRANSITION, VERSION_CONFLICT and KEY_REUSED to distinguish 409 recovery.
+
+
+===== FILE .gitignore =====
+
+node_modules/
+dist/
+coverage/
+.env
+.env.*
+!.env.example
+*.log
+.cache/
+.vercel/
+.local/
+playwright-report/
+test-results/
+.DS_Store
+
+
+===== FILE START-HERE.md =====
+
+# MÉLORA Beauty • Start here
+
+This folder is a school project kit. It contains the plans, sample records, local images and a clickable catalog preview. Your coding assistant will build the React store and Express API from these files. You can review the look without installing anything.
+
+1. On Windows, right-click the ZIP → Extract All → Extract. Keep the folder together. On Mac, double-click the ZIP.
+2. Open PREVIEW.html in a browser. Browse the samples and try selecting a shade. This reference page runs offline. It has no accounts, payments or database.
+3. Choose one path below. You only need one AI tool.
+
+## If your assistant can edit folders
+
+Open MELORA-Beauty as the project root. Open MASTER-PROMPT.txt, press Ctrl+A, Ctrl+C and paste into the assistant. Let it read the folder, build the project and run local tests. It should tell you which local address to open. Never send passwords or private .env files in chat.
+
+## If you are using a chat window such as Gemini
+
+Attach AI-BRIEF.txt, which combines the instructions, sample data and asset paths. Paste MASTER-PROMPT.txt. If attachments are limited, paste INSTRUCTIONS.md, the checklist and the relevant phase files one at a time. A chat without file tools can only give you code. Ask for complete files with their paths or a downloadable project if supported. Merge the returned client and server files into the extracted folder, keeping client/public/images and server/seeds. The text brief contains no photo bytes. If possible use a coding workspace so the assistant can perform these steps.
+
+## After the assistant builds the site
+
+1. Install [Node.js LTS](https://nodejs.org/) with npm included. Reopen your terminal. In Windows Explorer open the project folder, type cmd in the address bar and press Enter. Run these commands one line at a time from the folder containing README.md.
+   ```sh
+   node --version
+   npm --version
+   npm run setup
+   npm run dev
+   ```
+2. The assistant must create those scripts first. Setup installs dependencies and prepares the local demo. Keep the terminal open. Allow time for the first local database download. Use the displayed address, normally http://localhost:5173. Press Ctrl+C to stop. Local demo records reset on restart. For saved records use Atlas in server/deployment.md.
+3. Use the local admin details printed once by the server in demo mode. Open a second private window as a guest. Follow resources/testing-guide.md. Always use made-up contact details.
+4. To go online after testing, start with server/deployment.md and then client/deployment.md. Check costs before choosing a plan. Sharing a public link is optional unless your instructor requests it.
+5. Before grading, confirm the product list and approved imagery with your partner group. Save the project link or a local walkthrough, plus screenshots of the cart, simulation warning, order and dashboard. Keep private credentials out of screenshots.
+
+If you switch assistants, give the new one the current folder and updated checklist. AI-BRIEF.txt is a snapshot of the original kit. Current project files take priority.
+
+
+===== FILE client/.env.example =====
+
+VITE_API_BASE=/api
+# Only the Vite development server reads this. Keep credentials out of client/.
+DEV_API_TARGET=http://localhost:4000
+
+
+===== FILE client/deployment.md =====
+
+# 2 • Publish the storefront on Vercel
+
+Complete server/deployment.md first. Have your Railway HTTPS address ready. Your assistant should already have built and tested the app. The offline preview is separate from the Vite app.
+
+## Prepare routing
+
+1. Open client/vercel.json in your editor. Ask the assistant to use the following rules and replace YOUR-RAILWAY-DOMAIN with your real host name only. The host name is public. Do not put credentials here. Keep the API rule first.
+
+   ```json
+   {
+     "$schema": "https://openapi.vercel.sh/vercel.json",
+     "rewrites": [
+       { "source": "/api/:path*", "destination": "https://YOUR-RAILWAY-DOMAIN/api/:path*" },
+       { "source": "/(.*)", "destination": "/index.html" }
+     ]
+   }
+   ```
+
+2. Keep browser requests on /api. This setup sends API calls to Railway while keeping a single browser origin. The second rule lets a refreshed product page load the React app. Confirm ordinary /images and /assets files still load after deployment.
+3. Run npm run build at the repository root. In GitHub Desktop review changes, commit and Push origin.
+
+## Create the project
+
+1. Sign up at [Vercel](https://vercel.com/) using GitHub. Choose a plan appropriate for the school project and review charges. Select Add New → Project and import the private repository. If missing, grant the Vercel GitHub app access to that repository.
+2. Name the project melora-beauty or another available name. Click Edit next to Root Directory, select client and confirm. Framework preset is Vite. Install command npm ci, build command npm run build, output directory dist. Use the same Node major version tested locally.
+3. Add VITE_API_BASE with value /api in Environment Variables for Production. Do not put database, admin or image storage secrets here. DEV_API_TARGET is only for local development.
+4. Click Deploy. Read the build log through completion. Copy the stable production address, including https:// and no final slash. Use the production domain rather than a per-commit preview URL.
+5. Return to Railway → melora-api → Variables. Set CLIENT_ORIGIN to that exact address. Deploy the change. Wait for the health check before retrying login.
+6. Open the Vercel address in a private window. Visit /api/health on that same domain. Expect JSON. Open /shop and refresh /product/rose-letter-lipstick. Test product images, login, guest order, tracking, admin status change and logout.
+7. Test the production link on another phone without an account. If asked for a hosting login, review project access settings and instructor access before sharing. Give the instructor the storefront link only. Keep administration private.
+
+## Fix common problems
+
+| Symptom | Check |
+| --- | --- |
+| Page refresh returns 404 | Verify vercel.json sits in client/, is committed and includes the fallback |
+| API responds with HTML | Put the API rule first. Use the Railway host without a duplicated /api |
+| Login disappears | Check session cookie on the Vercel domain, HTTPS proxy trust, exact CLIENT_ORIGIN, stable session secret and noncached /api/auth/session |
+| 403 on checkout | Reopen production URL, renew session token, verify Origin and redeploy Railway after changes |
+| Blank images | Verify exact capitalization in Git and paths starting /images/, excluding public/ |
+| Changes missing | Check the production branch. Push changes and redeploy after changing build variables |
+
+For rollback, use the last working deployment in the hosting dashboard or revert the code commit and push. Retest the live URL. If you change domains, update CLIENT_ORIGIN again.
+
+[Vercel monorepos](https://vercel.com/docs/monorepos) · [Vite and deep links](https://vercel.com/docs/frameworks/frontend/vite) · [External rewrites](https://vercel.com/docs/routing/rewrites)
+
+
+===== FILE logo-prompt.txt =====
+
+Design an original vector-style identity for a Philippine cosmetics boutique. On a transparent background center the exact uppercase word MÉLORA, with the acute accent clearly above the É. Use a refined high-contrast serif, gently flared M, balanced O, crisp hairlines and ample optical spacing. Directly beneath it center the much smaller, widely tracked sans-serif word BEAUTY. Espresso #3D2926 lettering. A single restrained champagne #C6A46C hairline detail may echo the acute accent. Quiet, editorial, feminine and legible at 160 pixels wide. Flat ink only. No shadows, gradients, extra words, faces, crowns, makeup illustrations, brand imitations or mockup scenes. Render a clean horizontal lockup with generous clear space.
+
+For a second, separate square favicon, use a single custom serif M with the small diagonal accent motif on warm ivory #FAF7F2. Check at 16 and 32 pixels. Supply a one-color version as well. Verify spelling by eye. Re-typeset the wordmark as accessible live text or redraw as true SVG for production. Do not rename a bitmap to .svg.
+
+
+===== FILE resources/image-sources.md =====
+
+# Image register • MÉLORA Beauty
+
+The 40 local JPGs are editorial illustrations downloaded from free Unsplash photo listings under the [Unsplash License](https://unsplash.com/license). Each link below credits the contributor. Retain this file. Use the images within the school project. Respect separate rights in packaging or trademarks. No photographer or visible brand endorses the store. Verify permissions for a different use.
+
+Paths are relative to client/public/images. Photos suggest color, texture or product type. A picture is not proof of a specific SKU, shade, formula or packaging. Keep “Illustrative photo • classroom sample” visible in the gallery. Replace with approved partner photos for an actual catalog.
+
+| File | Photographer and source | Pixels |
+| --- | --- | --- |
+| products/p01.jpg | [@createandmakeup](https://unsplash.com/photos/red-lipstick-on-white-surface-NnsqpLjiA94) | 960 × 627 |
+| products/p02.jpg | [@amandadalbjorn](https://unsplash.com/photos/red-lancome-lipstick-t7WrWaewbtw) | 960 × 1440 |
+| products/p03.jpg | [@missswiss](https://unsplash.com/photos/red-and-silver-bottle-with-red-heart-print-RsHTTUlG6lU) | 960 × 720 |
+| products/p04.jpg | [@lillianette](https://unsplash.com/photos/a-pink-lip-gloss-next-to-a-lipstick-tube-4B7CajNDgSo) | 960 × 1450 |
+| products/p05.jpg | [@missswiss](https://unsplash.com/photos/pink-and-brown-tube-bottles-8rjr0EzI8yk) | 960 × 720 |
+| products/p06.jpg | [@missswiss](https://unsplash.com/photos/pink-lipstick-on-pink-surface-QM77NRAFVOg) | 960 × 720 |
+| products/p07.jpg | [@edznorton](https://unsplash.com/photos/white-and-black-spray-bottle-20h-C0vaNBA) | 960 × 1280 |
+| products/p08.jpg | [@karenm28](https://unsplash.com/photos/a-syringe-and-a-tube-of-medicine-Ock3hMW4aA8) | 960 × 720 |
+| products/p09.jpg | [@missswiss](https://unsplash.com/photos/black-and-pink-make-up-brushes-wdoc1xFf7bA) | 960 × 720 |
+| products/p10.jpg | [@giorgiotrovato](https://unsplash.com/photos/a-close-up-of-a-black-tube-of-lipstick-ftLmeYwN2p8) | 960 × 960 |
+| products/p11.jpg | [@superkitina](https://unsplash.com/photos/a-white-table-topped-with-two-different-types-of-makeup-8JsIE0k0aLU) | 960 × 960 |
+| products/p12.jpg | [@missswiss](https://unsplash.com/photos/lipstick-smears-in-four-shades-crSkE1CKQL0) | 960 × 1344 |
+| products/p13.jpg | [@createandmakeup](https://unsplash.com/photos/black-and-red-square-frame-EyrjiJAwLjQ) | 960 × 695 |
+| products/p14.jpg | [@melanfolia](https://unsplash.com/photos/eight-round-silver-coins-on-white-surface-cWa1_mght10) | 960 × 640 |
+| products/p15.jpg | [@missswiss](https://unsplash.com/photos/silver-and-black-makeup-brush-2avqIBH252Y) | 960 × 720 |
+| products/p16.jpg | [@anniespratt](https://unsplash.com/photos/black-too-faced-mascara-fiMx7fLi5F8) | 960 × 1442 |
+| products/p17.jpg | [@pokoskincare](https://unsplash.com/photos/white-and-gray-round-plastic-container-QTGB4D8kDoc) | 960 × 640 |
+| products/p18.jpg | [@eve__3d](https://unsplash.com/photos/a-jar-of-white-cream-floats-above-a-rock-01YhA5XDDLk) | 960 × 960 |
+| products/p19.jpg | [@eladepure](https://unsplash.com/photos/a-gel-facial-cleanser-is-pictured-j07wi0zn0Ho) | 960 × 960 |
+| products/p20.jpg | [@reubenmansell](https://unsplash.com/photos/white-plastic-bottle-on-blue-surface-oFgXybl7z3E) | 960 × 960 |
+| products/p21.jpg | [@natallia_jpeg](https://unsplash.com/photos/a-tube-of-cream-on-a-pink-background-wbr1UHzpwyM) | 960 × 1280 |
+| products/p22.jpg | [@msulyman](https://unsplash.com/photos/a-glass-bottle-with-a-black-top-and-a-silver-cap-gtxxkGEoaBM) | 960 × 960 |
+| products/p23.jpg | [@edznorton](https://unsplash.com/photos/brown-and-silver-makeup-brush-hSC_fT5T1rw) | 960 × 1280 |
+| products/p24.jpg | [@missswiss](https://unsplash.com/photos/gray-and-white-calvin-klein-egg-OWNYVarbnIc) | 960 × 640 |
+| banners/first-light.jpg | [@pmvch](https://unsplash.com/photos/pink-cosmetic-containers-and-makeup-brush-dMjkQJs58uo) | 1920 × 1281 |
+| banners/lip-edit.jpg | [@happysurd](https://unsplash.com/photos/a-group-of-lipsticks-stacked-on-top-of-each-other-BmOirYFbF-U) | 1920 × 1920 |
+| banners/skin-ritual.jpg | [@mahendra_10](https://unsplash.com/photos/skincare-products-with-leaves-on-a-light-background-g6q3lFAe3kA) | 1920 × 1097 |
+| categories/lips.jpg | [@pmvch](https://unsplash.com/photos/an-assortment-of-makeup-products-on-a-pink-background-sCFL6R7loQk) | 960 × 1173 |
+| categories/face.jpg | [@aleriosmtz](https://unsplash.com/photos/a-couple-of-oranges-sitting-on-top-of-a-table-XfB_RMTIdIM) | 960 × 1280 |
+| categories/eyes.jpg | [@maxeylash](https://unsplash.com/photos/assorted-color-make-up-brushes-wsCwj455vh0) | 960 × 1438 |
+| categories/skin.jpg | [@henrydavisonny](https://unsplash.com/photos/skincare-cream-serum-eucalyptus-and-fluffy-elements-on-marble-E30Dik5cHO8) | 960 × 640 |
+| categories/tools.jpg | [@edznorton](https://unsplash.com/photos/black-and-brown-makeup-brush-set-PEttXYw9hi8) | 960 × 1280 |
+| showcase/pigment.jpg | [@vladllenka](https://unsplash.com/photos/a-close-up-of-a-lipstick-swatch-with-a-white-background-ZmLnJlaAN7o) | 960 × 1200 |
+| showcase/cream.jpg | [@kelseycurtis](https://unsplash.com/photos/white-cream-smear-on-beige-surface-kD9qprR6HBI) | 960 × 1021 |
+| showcase/water.jpg | [@loganvoss](https://unsplash.com/photos/abstract-metallic-swirls-on-a-white-background-fR4j1f1qB6k) | 960 × 540 |
+| showcase/powder.jpg | [@igorrand](https://unsplash.com/photos/assorted-color-powders-3J4HyvV9bwY) | 960 × 617 |
+| showcase/blend.jpg | [@missswiss](https://unsplash.com/photos/person-holding-white-heart-shaped-ornament-3iSpG-NHsLs) | 960 × 768 |
+| lifestyle/shelf.jpg | [@eladepure](https://unsplash.com/photos/skincare-serum-bottles-on-shelf-tWxfxTvvH8g) | 960 × 960 |
+| lifestyle/ritual.jpg | [@sophiebarrowauthor](https://unsplash.com/photos/a-group-of-bottles-and-a-rope-on-a-snowy-ground-xQdp-KbIG3s) | 960 × 641 |
+| lifestyle/vanity.jpg | [@shamblenstudios](https://unsplash.com/photos/pink-and-brown-makeup-brush-set-xwM61TPMlYk) | 960 × 960 |
+
+## Reference links
+
+The two external product examples use names and selected shades from [rhode](https://www.rhodeskin.com/products/peptide-lip-tint-toast-unscented) and [Rare Beauty](https://www.rarebeauty.com/products/soft-pinch-liquid-blush). Their photographs here are generic illustrations. No product photography was taken from those shops. All item descriptions are original demo copy.
+
+For design research see [rhode](https://www.rhodeskin.com/) for collection navigation and [Rare Beauty](https://www.rarebeauty.com/) for search suggestions and empty results. Create original styling and text.
+
+
+===== FILE resources/testing-guide.md =====
+
+# Test plan and class walkthrough
+
+## Check the supplied kit
+
+After extracting, open PREVIEW.html in a browser. Select Next, choose Explore lips and expect six products. Search Merlot and open After Hours Lipstick. Select Dahlia and expect Sold out. Press Escape. Choose All to restore all 24. Scroll to the credit. If Python 3 is available run python resources/verify-kit.py from the main folder to check the original seed files. This preview has no checkout.
+
+## Automated acceptance tests for the implementation
+
+Use a new test database with fixtures from server/seeds. Reset it between tests. Keep tests isolated from all deployed services. Run npm test, npm run build and npm run test:e2e at the root. Install Playwright Chromium during the test setup.
+
+| Test | Expected result |
+| --- | --- |
+| Seed twice after changing a stock value | 5 categories, 24 items, 49 unique SKUs, 2 codes. Edited stock survives |
+| Anonymous load | Session token, public catalog, correct hero, eight featured products |
+| Register with role field or access admin as a user | Rejected. One existing administrator remains |
+| Guest reads private orders or another user opens an order | No customer data in response |
+| Search Tea Rose, filter Lips, navigate back | Matching product and preserved query, no stale suggestions |
+| Add two Tea Rose units then add another | One MB01-01 line with quantity 3. Different shades remain separate |
+| Select MB02-02 | Dahlia is sold out and cannot be purchased |
+| MB24-02 | Three Sage sponges appear in low stock |
+| Submit without consent, with a real payment field or forged price | Request rejected, inventory unchanged |
+| Two concurrent buyers request final unit | Exactly one success. Other receives stock conflict. No negative inventory |
+| Repeat order with same key and payload | Same reference and one stock decrement. Changed payload returns 409 |
+| Cancel twice | One restoration only. Invalid transition rejected |
+| Review before completion or without purchase | Rejected. Valid completed review waits for admin approval |
+| Change product price, archive it | Old receipt still shows original title, price and shade |
+| Track with wrong reference or email | Same generic failure, no disclosure |
+| Expire session during checkout | Session prompt and preserved bag. No duplicate order |
+| Stop API or fail image loading | Retry action and stable layout with meaningful fallback |
+| Upload invalid file or oversize image | Clear error and no inserted media |
+| Check dashboard with one completed and one cancelled order | Only completed order contributes to sales and rankings |
+
+## Price fixtures in pesos
+
+| Cart | Code | Fulfillment | Expected |
+| --- | --- | --- | --- |
+| Rose Letter × 1 = ₱395 | None | Delivery | ₱480 |
+| Rose Letter × 2 = ₱790 | PETAL50 | Delivery | ₱825 |
+| Rose Letter × 2 = ₱790 | PETAL50 | Pickup | ₱740 |
+| Rose Letter × 2 = ₱790 | GLOW10 | Delivery | Below minimum, ask to remove code |
+| Rose Letter × 3 = ₱1,185 | GLOW10 | Delivery | ₱1,151.50 |
+| Rose Letter × 4 = ₱1,580 | GLOW10 | Delivery | ₱1,422 |
+| Rose Letter × 6 = ₱2,370 | GLOW10 | Delivery | ₱2,170 after ₱200 cap |
+
+Also test shipping at 149999 and 150000 centavos, both voucher minimums one centavo below and at the threshold, and an expired quote. COD, GCash and card must each show the warning, require a new checkbox acknowledgment and avoid external payment traffic.
+
+## Browser and accessibility checks
+
+At 320, 375, 768, 1024 and 1440 px verify no horizontal page overflow, readable controls, visible focus, keyboard navigation and no accidental form submissions. Test 200% zoom, reduced motion, high contrast, screen reader announcements, dialog Escape and focus return. Test real touch scrolling and drawer behavior. Run axe and resolve serious findings. Reload deep links and verify every photo and footer. Check network responses for leaked secrets or personal details.
+
+## Three-minute class demonstration after implementation
+
+1. Show the home page on a phone. Explain that the shop is a student project and purchases are simulated.
+2. Choose Lips → Rose Letter Lipstick → Tea Rose. Add two. Apply PETAL50 and show the ₱825 delivery total.
+3. Use guest checkout, invented details and simulated GCash. Point out the warning. Place the order and copy the reference.
+4. In another window, sign in as admin. Find the order, confirm it and demonstrate the stock change.
+5. Return to the guest window, track the order with the reference and fictional email, then show the team credit.
+
+Before submission check the product selection with the partner group. Do not include administrator credentials, database URLs or real customer details in slides or screenshots.
+
+
+===== FILE resources/verify-kit.py =====
+
+"""Check the original MÉLORA kit with Python 3. No packages required."""
+from pathlib import Path
+import json, re
+root = Path(__file__).resolve().parents[1]
+def read(name):
+    return json.loads((root / 'server/seeds' / (name + '.json')).read_text(encoding='utf-8'))
+def check(ok, message):
+    if not ok:
+        raise ValueError(message)
+products, categories, vouchers = map(read, ['products', 'categories', 'vouchers'])
+cats = {c['slug'] for c in categories}
+check(len(products) == len({p['slug'] for p in products}) == 24, 'Check product slugs')
+check(len(cats) == len(categories) == 5, 'Check categories')
+check(sum(p['featured'] for p in products) == 8, 'Featured count')
+check({v['code'] for v in vouchers} == {'GLOW10', 'PETAL50'}, 'Check vouchers')
+skus = []
+paths = [c['image'] for c in categories]
+for p in products:
+    check(p['category'] in cats and p['priceCentavos'] > 0 and p['variants'], p['slug'])
+    paths.extend(p['images'])
+    for v in p['variants']:
+        check(v['stock'] >= 0 and (v['hex'] is None or re.fullmatch('#[0-9a-fA-F]{6}',v['hex'])),v['sku'])
+        skus.append(v['sku'])
+check(len(skus) == len(set(skus)) == 49, 'Check SKUs')
+for path in paths:
+    check((root / 'client/public' / path.lstrip('/')).is_file(),path)
+images = root / 'client/public/images'
+credits = (root/'resources/image-sources.md').read_text(encoding='utf-8')
+photos = list(images.rglob('*.jpg'))
+check(len(photos)==40, 'Check photo count')
+for path in photos:
+    check(path.relative_to(images).as_posix() in credits and path.read_bytes().startswith(b'\xff\xd8'),str(path))
+check('Jen B. Opeso and Groupmates' in (root/'PREVIEW.html').read_text(encoding='utf-8'), 'Check footer')
+print('PASS: 24 products, 49 SKUs, 5 categories, 2 vouchers, 40 credited images and team credit.')
+
+
+===== FILE resources/website-content.md =====
+
+# Store copy and asset map
+
+## Persistent identity
+
+**MÉLORA Beauty**  
+Your Beauty, Softly Elevated.
+
+Announcement on all pages — “School demo • Use sample details only. No real purchases or deliveries.”
+
+Footer on all routes including login, order screens, errors and admin
+
+> © 2026 MÉLORA Beauty. All rights reserved.  
+> Made with ♡ by Jen B. Opeso and Groupmates
+
+Render the heart as a rose outline with accessible text “love”. Keep the name and capitalization exact. Include links to Shop, Our Story, How to Order, Track Order, Contact, FAQ and all four policies.
+
+## Homepage
+
+All image paths below start at /images/. Use live text beside the photos.
+
+| File | Eyebrow and headline | Body | Action |
+| --- | --- | --- | --- |
+| banners/first-light.jpg | The everyday edit • Your Beauty, Softly Elevated. | From a rose-tinted lip to a soft wash of blush, find the colors that feel like you. | Explore all → /shop |
+| banners/lip-edit.jpg | The lip edit • A little more rose. | Try a sheer tint, a satin finish or a glassy gloss. | Explore lips → /shop?category=lips |
+| banners/skin-ritual.jpg | The skin ritual • A quiet morning. | Choose a cleanser, serum and cream for your shelf. | Explore skin → /shop?category=skin |
+
+“Five ways to start” uses the categories in seed order. “The MÉLORA edit” uses featured products. “On the vanity” pairs lifestyle/vanity.jpg with the Rose Letter Lipstick, Tea Party Blush and Silk Fan Brush links. “Why shop here?” highlights named shade swatches, clear peso totals and guest tracking. Show “Bestsellers” only after completed demo orders exist.
+
+## Our story
+
+Use lifestyle/shelf.jpg. “We’re Jen B. Opeso and groupmates. For our class project, we imagined a beauty counter where you could explore a lip color, check a price in pesos and try ordering at your own pace. We called it MÉLORA Beauty.”
+
+Mission — “Make it easy to compare colors, textures and prices in one place.”  
+Vision — “A welcoming beauty counter that fits on a phone.”  
+Goal — “Help a first-time shopper go from choosing a shade to tracking a practice order.”  
+Pair lifestyle/ritual.jpg with a link to the skincare collection.
+
+## How to order
+
+1. Choose a product and select an available shade or finish.
+2. Add it to your bag. Review quantities and try PETAL50 on ₱500 or more.
+3. Continue as a guest or sign in. Use made-up details and select delivery or pickup.
+4. Choose a simulated payment option. Read the notice and confirm the practice order.
+5. Copy the reference. Use it with your sample email under Track Order.
+
+## Checkout strings
+
+- Confirmation prompt — “Simulation only. No money will be charged, no payment will be sent and no parcel will be delivered. Use fictional details only.”
+- Unchecked box — “I understand this is a class simulation.”
+- Submit — “Place demo order”
+- Receipt — “Practice order received. Save your reference below. No payment or delivery will take place.”
+- Stock conflict — “That shade just ran low. Review the quantity in your bag.”
+- Empty bag — “Your bag is empty. Explore the collection.”
+- No matches — “Try a different shade or clear your filters.”
+- Unavailable service — “We couldn’t reach the shop. Your bag is still here. Try again.”
+
+## Help and policies
+
+**Contact.** “Send a practice question to the class dashboard. Use a fictional email such as guest@example.com. A message stays inside the demo.” Show a success reference after saving. Hide phone, external email, social links and location until the group supplies approved values.
+
+**FAQ.** Can I order without an account? Yes, use guest checkout. Can I pay with GCash? You can practice choosing it, with no transfer. Are these prices real? All prices and stock levels are examples. Where is my receipt? Print it on the confirmation screen or look up the order status with your reference and sample email.
+
+**Privacy.** “Use invented information. This demo stores practice accounts, order details and inquiries so the group can demonstrate the store. The bag, favorites and recently viewed items stay in this browser. Clear them under Shopping preferences. Ask the group to remove demo records through Contact. The group will delete hosted class data after assessment.”
+
+**Terms.** “MÉLORA Beauty is an academic demonstration. Product photos, stock and prices are illustrative. No sale or brand partnership is implied. No real payment details are accepted.”
+
+**Shipping and pickup.** “Practice delivery is ₱85, waived at ₱1,500 before discounts. Classroom pickup is free. Status changes are simulated by the group. No shipment or visit is required.”
+
+**Returns and refunds.** “Send a cancellation request through Contact using the practice reference. The group can cancel before dispatch or pickup readiness. No funds change hands, so there is no real refund.”
+
+
+===== FILE server/.env.example =====
+
+NODE_ENV=development
+PORT=4000
+CLIENT_ORIGIN=http://localhost:5173
+DB_MODE=memory
+MONGODB_URI=
+SESSION_SECRET=
+SEED_ON_START=true
+ADMIN_EMAIL=
+ADMIN_PASSWORD=
+CLOUDINARY_URL=
+
+
+===== FILE server/deployment.md =====
+
+# 1 • Put the API online with Railway and MongoDB Atlas
+
+Only follow this guide after the assistant has generated the application. If you only need to demonstrate the site from a laptop, use START-HERE.md instead. Hosting can cost money. Review usage and billing limits first. This is a classroom project with invented data.
+
+## A. Prepare a private repository
+
+1. Run npm test and npm run build in the main folder. Check that server/package.json, server/package-lock.json, server/src, client/package.json and client/package-lock.json exist. Fix any failures with your assistant before publishing.
+2. Create a free account at [GitHub](https://github.com/) and sign into [GitHub Desktop](https://desktop.github.com/). In Desktop choose File → Add Local Repository and select the project folder. If it has no repository yet, choose the offered create option. Confirm the repository root directly contains client and server.
+3. Review Changes. Keep .env.example files, both lockfiles, the images and seed data. Exclude .env files, passwords, tokens, node_modules and dist. If secrets were committed, replace them before publishing and remove the exposed values from Git history.
+4. Enter “Initial school demo” in Summary. Commit to main, then Publish repository. Keep it private. Grant hosting apps access only to this repository. Future changes use Commit to main then Push origin.
+
+## B. Create the database
+
+1. Register at [Atlas](https://www.mongodb.com/cloud/atlas/register), verify your email, and create a project named MeloraSchool.
+2. Choose Create or Build a Database. Select an available low-cost or free deployment that supports transactions. Pick a nearby region, name the cluster melora and confirm the displayed cost. Wait until ready.
+3. Under Security → Database Access (or Database & Network Access → Database Users), create a password user melora_app. Generate a long unique password and save it in a password manager. Give it readWrite on the melora database only. This database login is separate from your website admin and Atlas account.
+4. Under Network Access → IP Access List, add your current IP for local use. For Railway use the outbound IP step below. Keep access restricted.
+5. On the cluster click Connect → Drivers → Node.js. Copy the connection string. Replace the password marker with the database password, URL-encoding special characters, and put melora after the slash before the question mark. Preserve the real cluster host and connection options. Example structure only
+
+   ```text
+   mongodb+srv://melora_app:ENCODED_PASSWORD@YOUR_CLUSTER.mongodb.net/melora?retryWrites=true&w=majority
+   ```
+
+6. For a persistent local demo, set DB_MODE=atlas and MONGODB_URI in server/.env. Set private bootstrap ADMIN_EMAIL and ADMIN_PASSWORD, keep SEED_ON_START=true for the first launch, run npm run dev and check the products. Then remove bootstrap credentials and turn seeding off. Use a separate database for hosting if you want a clean class demonstration. Never run automated tests on it.
+
+## C. Configure the service
+
+1. Sign in at [Railway](https://railway.com/) with GitHub. Create an empty project and add an Empty Service named melora-api. Open the service Settings and set Root Directory to /server. Connect Repo and choose your private repository and main branch. Hold deployment until variables are ready.
+2. In Settings → Networking check for Enable Static IPs. Railway documents this as a Pro feature. If available and you agree to the displayed cost, enable it, copy the listed outbound IPv4 addresses and add them individually in Atlas IP Access List. Redeploy after enabling. Your Railway public web domain is not its outbound IP. If your plan lacks stable outbound access, use the local demo with your own allowed address or arrange a supported fixed egress option. Do not open Atlas to the entire internet just to make the demo work.
+3. Set Build Command to npm run build and Start Command to npm start. Let the platform install packages using the lockfile. Ensure TypeScript and all build tools are installed during build. If missing, use npm ci --include=dev && npm run build as the build command. Healthcheck Path is /api/health. Let Railway provide PORT.
+4. In Variables create the values below without quotes. To generate SESSION_SECRET run this in your own terminal and keep its output private.
+
+   ```sh
+   node -e "console.log(require('node:crypto').randomBytes(32).toString('hex'))"
+   ```
+
+| Variable | What to enter |
+| --- | --- |
+| NODE_ENV | production |
+| DB_MODE | atlas |
+| MONGODB_URI | Connection string from B |
+| SESSION_SECRET | Newly generated random value |
+| CLIENT_ORIGIN | Initially https://example.invalid to block browser writes, then the exact Vercel production origin without a final slash |
+| SEED_ON_START | true on first deployment, then false |
+| ADMIN_EMAIL | Private demo administrator login on first creation only |
+| ADMIN_PASSWORD | Unique password of at least 16 characters on first creation only |
+| CLOUDINARY_URL | Optional. Leave unset to use database-backed image uploads |
+
+5. Review pending changes, deploy and open Logs. Wait for database readiness. Look for a successful seed and admin creation without credentials. If the account was already created locally on this database, use that password. Seeding must preserve existing records.
+6. Settings → Networking → Public Networking → Generate Domain. Use the app's listening port. Open https://YOUR-RAILWAY-DOMAIN/api/health and check for ok=true. Open /api/products?limit=1 and check meta.total=24 on a fresh database.
+7. Remove ADMIN_EMAIL and ADMIN_PASSWORD after successful setup. Set SEED_ON_START=false and redeploy. Verify health again. Continue with client/deployment.md. Return here to replace CLIENT_ORIGIN after Vercel assigns its domain.
+
+## D. Optional Cloudinary
+
+Create a [Cloudinary](https://cloudinary.com/) account only if you want hosted uploads outside MongoDB. Open your product environment and API Keys. Use its cloud name, key and secret in CLOUDINARY_URL in the server Variables tab only. Follow the SDK format cloudinary://API_KEY:API_SECRET@CLOUD_NAME. Redeploy and test a small admin upload. Existing /images paths remain on Vercel. Never add upload credentials to Vite variables.
+
+## Troubleshooting and cleanup
+
+- Timeout connecting to Atlas — verify allowed outbound IP, cluster status, credentials and database name. Authentication error — verify the database user and encoded password.
+- Build cannot find package.json — verify /server and the branch. Health fails — check port binding, the health path and database readiness.
+- No products — check seed JSON is included in the deployed server directory and temporarily enable safe insert-only seeding. Do not clear the database.
+- If a deployment breaks, restore the last successful code from Git and redeploy. Code rollback does not restore database changes. Use a separate demo database and back it up before changes.
+- After grading, remove demo records and temporary access entries, stop unused services and check billing.
+
+[Railway monorepos](https://docs.railway.com/deployments/monorepo) · [Public domains](https://docs.railway.com/networking/public-networking) · [Static outbound IPs](https://docs.railway.com/networking/static-outbound-ips) · [Health checks](https://docs.railway.com/deployments/healthchecks) · [Atlas connections](https://www.mongodb.com/docs/atlas/connect-to-database-deployment/) · [Atlas access list](https://www.mongodb.com/docs/atlas/security/ip-access-list/) · [Cloudinary uploads](https://cloudinary.com/documentation/node_image_and_video_upload)
+
+
+===== FILE server/seeds/categories.json =====
+
+[
+  {
+    "slug": "lips",
+    "name": "Lips",
+    "image": "/images/categories/lips.jpg",
+    "sort": 1,
+    "active": true
+  },
+  {
+    "slug": "face",
+    "name": "Face",
+    "image": "/images/categories/face.jpg",
+    "sort": 2,
+    "active": true
+  },
+  {
+    "slug": "eyes",
+    "name": "Eyes",
+    "image": "/images/categories/eyes.jpg",
+    "sort": 3,
+    "active": true
+  },
+  {
+    "slug": "skin",
+    "name": "Skincare",
+    "image": "/images/categories/skin.jpg",
+    "sort": 4,
+    "active": true
+  },
+  {
+    "slug": "tools",
+    "name": "Tools",
+    "image": "/images/categories/tools.jpg",
+    "sort": 5,
+    "active": true
+  }
+]
+
+
+===== FILE server/seeds/products.json =====
+
+[
+  {
+    "slug": "rose-letter-lipstick",
+    "name": "Rose Letter Lipstick",
+    "brand": "MÉLORA Beauty",
+    "category": "lips",
+    "kind": "Lipstick",
+    "size": "3.5 g",
+    "finish": "Satin",
+    "description": "Trace the cupid’s bow with the tip, then turn the bullet on its side for a soft wash of rose.",
+    "priceCentavos": 39500,
+    "images": [
+      "/images/products/p01.jpg",
+      "/images/showcase/pigment.jpg"
+    ],
+    "alt": "Rose lipstick beside its dark case",
+    "variants": [
+      {
+        "sku": "MB01-01",
+        "label": "Tea Rose",
+        "hex": "#b66865",
+        "stock": 11
+      },
+      {
+        "sku": "MB01-02",
+        "label": "Fig",
+        "hex": "#93414d",
+        "stock": 12
+      },
+      {
+        "sku": "MB01-03",
+        "label": "Cocoa",
+        "hex": "#7a4235",
+        "stock": 13
+      }
+    ],
+    "featured": true,
+    "active": true
+  },
+  {
+    "slug": "after-hours-lipstick",
+    "name": "After Hours Lipstick",
+    "brand": "MÉLORA Beauty",
+    "category": "lips",
+    "kind": "Lipstick",
+    "size": "3 g",
+    "finish": "Velvet",
+    "description": "A deeper red for an evening look. Blot once for a muted edge or add a second pass for definition.",
+    "priceCentavos": 42500,
+    "images": [
+      "/images/products/p02.jpg",
+      "/images/showcase/pigment.jpg"
+    ],
+    "alt": "Open dark red lipstick on a neutral surface",
+    "variants": [
+      {
+        "sku": "MB02-01",
+        "label": "Merlot",
+        "hex": "#842639",
+        "stock": 12
+      },
+      {
+        "sku": "MB02-02",
+        "label": "Dahlia",
+        "hex": "#ab3546",
+        "stock": 0
+      }
+    ],
+    "featured": false,
+    "active": true
+  },
+  {
+    "slug": "petal-ink-lip-tint",
+    "name": "Petal Ink Lip Tint",
+    "brand": "MÉLORA Beauty",
+    "category": "lips",
+    "kind": "Lip tint",
+    "size": "5 ml",
+    "finish": "Sheer",
+    "description": "Dot the tint at the center of the lips and tap outward for a soft gradient.",
+    "priceCentavos": 28500,
+    "images": [
+      "/images/products/p03.jpg",
+      "/images/showcase/pigment.jpg"
+    ],
+    "alt": "Berry tint and applicator on pink",
+    "variants": [
+      {
+        "sku": "MB03-01",
+        "label": "Cherry",
+        "hex": "#b93147",
+        "stock": 13
+      },
+      {
+        "sku": "MB03-02",
+        "label": "Guava",
+        "hex": "#d56a73",
+        "stock": 16
+      },
+      {
+        "sku": "MB03-03",
+        "label": "Mulberry",
+        "hex": "#8c3656",
+        "stock": 19
+      }
+    ],
+    "featured": true,
+    "active": true
+  },
+  {
+    "slug": "peptide-lip-tint",
+    "name": "Peptide Lip Tint",
+    "brand": "rhode",
+    "category": "lips",
+    "kind": "Lip tint",
+    "size": "Full size",
+    "finish": "Glossy",
+    "description": "Compare sheer pink with rose taupe in the shade picker. Try either over a neutral lip pencil.",
+    "priceCentavos": 99500,
+    "images": [
+      "/images/products/p04.jpg",
+      "/images/showcase/pigment.jpg"
+    ],
+    "alt": "Rose lip color and a matching swatch",
+    "variants": [
+      {
+        "sku": "MB04-01",
+        "label": "Ribbon",
+        "hex": "#e5a3a1",
+        "stock": 14
+      },
+      {
+        "sku": "MB04-02",
+        "label": "Toast",
+        "hex": "#ab7466",
+        "stock": 18
+      }
+    ],
+    "featured": false,
+    "active": true
+  },
+  {
+    "slug": "sunday-syrup-gloss",
+    "name": "Sunday Syrup Gloss",
+    "brand": "MÉLORA Beauty",
+    "category": "lips",
+    "kind": "Lip gloss",
+    "size": "6 ml",
+    "finish": "Glassy",
+    "description": "A translucent layer of peach or pink. Sweep just over the center for a spot of shine.",
+    "priceCentavos": 32500,
+    "images": [
+      "/images/products/p05.jpg",
+      "/images/showcase/pigment.jpg"
+    ],
+    "alt": "Two gloss colors with applicators",
+    "variants": [
+      {
+        "sku": "MB05-01",
+        "label": "Apricot",
+        "hex": "#e99c85",
+        "stock": 15
+      },
+      {
+        "sku": "MB05-02",
+        "label": "Peony",
+        "hex": "#dc8090",
+        "stock": 20
+      }
+    ],
+    "featured": false,
+    "active": true
+  },
+  {
+    "slug": "mirror-lake-gloss",
+    "name": "Mirror Lake Gloss",
+    "brand": "MÉLORA Beauty",
+    "category": "lips",
+    "kind": "Lip gloss",
+    "size": "5 ml",
+    "finish": "High shine",
+    "description": "Keep the rest of the face simple and choose a barely tinted top coat for the lips.",
+    "priceCentavos": 29900,
+    "images": [
+      "/images/products/p06.jpg",
+      "/images/showcase/pigment.jpg"
+    ],
+    "alt": "Pale gloss with gold cap on pink",
+    "variants": [
+      {
+        "sku": "MB06-01",
+        "label": "Crystal",
+        "hex": "#f6ded6",
+        "stock": 16
+      },
+      {
+        "sku": "MB06-02",
+        "label": "Shell",
+        "hex": "#eeb7ad",
+        "stock": 22
+      }
+    ],
+    "featured": false,
+    "active": true
+  },
+  {
+    "slug": "second-light-foundation",
+    "name": "Second Light Foundation",
+    "brand": "MÉLORA Beauty",
+    "category": "face",
+    "kind": "Foundation",
+    "size": "30 ml",
+    "finish": "Natural",
+    "description": "Start with a small pump and blend from the center of the face for light, even-looking color.",
+    "priceCentavos": 69500,
+    "images": [
+      "/images/products/p07.jpg",
+      "/images/showcase/cream.jpg"
+    ],
+    "alt": "Pump bottle of liquid foundation",
+    "variants": [
+      {
+        "sku": "MB07-01",
+        "label": "Pearl",
+        "hex": "#f4d5bc",
+        "stock": 17
+      },
+      {
+        "sku": "MB07-02",
+        "label": "Sand",
+        "hex": "#dba17d",
+        "stock": 24
+      },
+      {
+        "sku": "MB07-03",
+        "label": "Amber",
+        "hex": "#b67953",
+        "stock": 16
+      },
+      {
+        "sku": "MB07-04",
+        "label": "Mocha",
+        "hex": "#774635",
+        "stock": 23
+      }
+    ],
+    "featured": true,
+    "active": true
+  },
+  {
+    "slug": "studio-veil-foundation",
+    "name": "Studio Veil Foundation",
+    "brand": "MÉLORA Beauty",
+    "category": "face",
+    "kind": "Foundation",
+    "size": "30 ml",
+    "finish": "Soft matte",
+    "description": "Use a dense brush to press a thin layer onto the T-zone. Build only where you want extra coverage.",
+    "priceCentavos": 74500,
+    "images": [
+      "/images/products/p08.jpg",
+      "/images/showcase/cream.jpg"
+    ],
+    "alt": "Foundation with a brush and cosmetic swatches",
+    "variants": [
+      {
+        "sku": "MB08-01",
+        "label": "Linen",
+        "hex": "#edc9a9",
+        "stock": 18
+      },
+      {
+        "sku": "MB08-02",
+        "label": "Honey",
+        "hex": "#c98e60",
+        "stock": 11
+      },
+      {
+        "sku": "MB08-03",
+        "label": "Chestnut",
+        "hex": "#985938",
+        "stock": 19
+      },
+      {
+        "sku": "MB08-04",
+        "label": "Umber",
+        "hex": "#613625",
+        "stock": 12
+      }
+    ],
+    "featured": false,
+    "active": true
+  },
+  {
+    "slug": "detail-wand-concealer",
+    "name": "Detail Wand Concealer",
+    "brand": "MÉLORA Beauty",
+    "category": "face",
+    "kind": "Concealer",
+    "size": "6 ml",
+    "finish": "Natural",
+    "description": "Use the tip for small areas and the flat side for a wider sweep. Blend the edges with a fingertip.",
+    "priceCentavos": 37500,
+    "images": [
+      "/images/products/p09.jpg",
+      "/images/showcase/cream.jpg"
+    ],
+    "alt": "Small tubes of complexion color",
+    "variants": [
+      {
+        "sku": "MB09-01",
+        "label": "Oat",
+        "hex": "#f0cfb0",
+        "stock": 19
+      },
+      {
+        "sku": "MB09-02",
+        "label": "Beige",
+        "hex": "#ce996f",
+        "stock": 13
+      },
+      {
+        "sku": "MB09-03",
+        "label": "Cacao",
+        "hex": "#8f533b",
+        "stock": 22
+      }
+    ],
+    "featured": false,
+    "active": true
+  },
+  {
+    "slug": "pocket-edit-concealer",
+    "name": "Pocket Edit Concealer",
+    "brand": "MÉLORA Beauty",
+    "category": "face",
+    "kind": "Concealer",
+    "size": "3 g",
+    "finish": "Cream",
+    "description": "A twist-up stick for precise touch-ups. Pat a thin layer onto the areas you want to cover.",
+    "priceCentavos": 34500,
+    "images": [
+      "/images/products/p10.jpg",
+      "/images/showcase/cream.jpg"
+    ],
+    "alt": "Cream complexion stick in a black tube",
+    "variants": [
+      {
+        "sku": "MB10-01",
+        "label": "Ivory",
+        "hex": "#f2d1b0",
+        "stock": 20
+      },
+      {
+        "sku": "MB10-02",
+        "label": "Caramel",
+        "hex": "#bf8256",
+        "stock": 15
+      },
+      {
+        "sku": "MB10-03",
+        "label": "Truffle",
+        "hex": "#704738",
+        "stock": 10
+      }
+    ],
+    "featured": false,
+    "active": true
+  },
+  {
+    "slug": "tea-party-blush",
+    "name": "Tea Party Blush",
+    "brand": "MÉLORA Beauty",
+    "category": "face",
+    "kind": "Blush",
+    "size": "5 g",
+    "finish": "Soft powder",
+    "description": "Pick up a little color with a fluffy brush and sweep from the apples of the cheeks toward the temples.",
+    "priceCentavos": 39500,
+    "images": [
+      "/images/products/p11.jpg",
+      "/images/showcase/cream.jpg"
+    ],
+    "alt": "Warm blush powder with a brush",
+    "variants": [
+      {
+        "sku": "MB11-01",
+        "label": "Biscuit",
+        "hex": "#ba7962",
+        "stock": 21
+      },
+      {
+        "sku": "MB11-02",
+        "label": "Petal",
+        "hex": "#df8b8b",
+        "stock": 17
+      },
+      {
+        "sku": "MB11-03",
+        "label": "Rosewood",
+        "hex": "#af5e64",
+        "stock": 13
+      }
+    ],
+    "featured": true,
+    "active": true
+  },
+  {
+    "slug": "soft-pinch-liquid-blush",
+    "name": "Soft Pinch Liquid Blush",
+    "brand": "Rare Beauty",
+    "category": "face",
+    "kind": "Blush",
+    "size": "Full size",
+    "finish": "Dewy",
+    "description": "Try a tiny dot high on the cheek and blend outward. Compare a muted mauve with a bright pink.",
+    "priceCentavos": 129500,
+    "images": [
+      "/images/products/p12.jpg",
+      "/images/showcase/cream.jpg"
+    ],
+    "alt": "Painted swatches of pink and coral",
+    "variants": [
+      {
+        "sku": "MB12-01",
+        "label": "Hope",
+        "hex": "#bc7178",
+        "stock": 22
+      },
+      {
+        "sku": "MB12-02",
+        "label": "Happy",
+        "hex": "#e87494",
+        "stock": 19
+      }
+    ],
+    "featured": false,
+    "active": true
+  },
+  {
+    "slug": "tea-room-quad",
+    "name": "Tea Room Quad",
+    "brand": "MÉLORA Beauty",
+    "category": "eyes",
+    "kind": "Eyeshadow",
+    "size": "4 pans",
+    "finish": "Mixed",
+    "description": "Pair a light lid color with a deeper crease shade. Use the darkest pan as a soft liner.",
+    "priceCentavos": 52500,
+    "images": [
+      "/images/products/p13.jpg",
+      "/images/showcase/powder.jpg"
+    ],
+    "alt": "Open four-pan eyeshadow palettes",
+    "variants": [
+      {
+        "sku": "MB13-01",
+        "label": "Chai",
+        "hex": "#b28169",
+        "stock": 23
+      },
+      {
+        "sku": "MB13-02",
+        "label": "Berry",
+        "hex": "#c16874",
+        "stock": 21
+      }
+    ],
+    "featured": true,
+    "active": true
+  },
+  {
+    "slug": "stardust-single",
+    "name": "Stardust Single",
+    "brand": "MÉLORA Beauty",
+    "category": "eyes",
+    "kind": "Eyeshadow",
+    "size": "1.8 g",
+    "finish": "Shimmer",
+    "description": "Press one shimmer shade onto the lid for a single-color look with a reflective center.",
+    "priceCentavos": 22500,
+    "images": [
+      "/images/products/p14.jpg",
+      "/images/showcase/powder.jpg"
+    ],
+    "alt": "Loose pressed pigment in muted tones",
+    "variants": [
+      {
+        "sku": "MB14-01",
+        "label": "Plum",
+        "hex": "#93596b",
+        "stock": 24
+      },
+      {
+        "sku": "MB14-02",
+        "label": "Pewter",
+        "hex": "#777078",
+        "stock": 23
+      }
+    ],
+    "featured": false,
+    "active": true
+  },
+  {
+    "slug": "ribbon-lash-mascara",
+    "name": "Ribbon Lash Mascara",
+    "brand": "MÉLORA Beauty",
+    "category": "eyes",
+    "kind": "Mascara",
+    "size": "8 ml",
+    "finish": "Defined",
+    "description": "Use the tapered wand to comb through the outer lashes and separate the tips.",
+    "priceCentavos": 39500,
+    "images": [
+      "/images/products/p15.jpg",
+      "/images/showcase/powder.jpg"
+    ],
+    "alt": "Open mascara wand on pink",
+    "variants": [
+      {
+        "sku": "MB15-01",
+        "label": "Black",
+        "hex": "#211b1c",
+        "stock": 10
+      },
+      {
+        "sku": "MB15-02",
+        "label": "Brown",
+        "hex": "#533632",
+        "stock": 10
+      }
+    ],
+    "featured": false,
+    "active": true
+  },
+  {
+    "slug": "midnight-fan-mascara",
+    "name": "Midnight Fan Mascara",
+    "brand": "MÉLORA Beauty",
+    "category": "eyes",
+    "kind": "Mascara",
+    "size": "9 ml",
+    "finish": "Volume",
+    "description": "Place the brush near the lash roots and lift toward the ends for a full fan shape.",
+    "priceCentavos": 44500,
+    "images": [
+      "/images/products/p16.jpg",
+      "/images/showcase/powder.jpg"
+    ],
+    "alt": "Mascara tube and exposed wand",
+    "variants": [
+      {
+        "sku": "MB16-01",
+        "label": "Onyx",
+        "hex": "#191517",
+        "stock": 11
+      }
+    ],
+    "featured": false,
+    "active": true
+  },
+  {
+    "slug": "cloud-silk-face-cream",
+    "name": "Cloud Silk Face Cream",
+    "brand": "MÉLORA Beauty",
+    "category": "skin",
+    "kind": "Facial cream",
+    "size": "50 ml",
+    "finish": "Rich cream",
+    "description": "A rich texture for the last step of a simple evening routine. Smooth a small amount over the cheeks.",
+    "priceCentavos": 59500,
+    "images": [
+      "/images/products/p17.jpg",
+      "/images/showcase/water.jpg"
+    ],
+    "alt": "White face cream in an open jar",
+    "variants": [
+      {
+        "sku": "MB17-01",
+        "label": "Classic",
+        "hex": null,
+        "stock": 12
+      }
+    ],
+    "featured": true,
+    "active": true
+  },
+  {
+    "slug": "petal-water-gel",
+    "name": "Petal Water Gel",
+    "brand": "MÉLORA Beauty",
+    "category": "skin",
+    "kind": "Moisturizer",
+    "size": "45 ml",
+    "finish": "Gel cream",
+    "description": "A light gel texture for layering under makeup. Spread a thin layer before applying base color.",
+    "priceCentavos": 52500,
+    "images": [
+      "/images/products/p18.jpg",
+      "/images/showcase/water.jpg"
+    ],
+    "alt": "Open cream jar with a suspended lid",
+    "variants": [
+      {
+        "sku": "MB18-01",
+        "label": "Classic",
+        "hex": null,
+        "stock": 13
+      }
+    ],
+    "featured": false,
+    "active": true
+  },
+  {
+    "slug": "quiet-foam-cleanser",
+    "name": "Quiet Foam Cleanser",
+    "brand": "MÉLORA Beauty",
+    "category": "skin",
+    "kind": "Cleanser",
+    "size": "100 ml",
+    "finish": "Foam",
+    "description": "Work a small amount between wet palms to create a light foam, then rinse away.",
+    "priceCentavos": 37500,
+    "images": [
+      "/images/products/p19.jpg",
+      "/images/showcase/water.jpg"
+    ],
+    "alt": "Cleanser tube with a clear gel smear",
+    "variants": [
+      {
+        "sku": "MB19-01",
+        "label": "Classic",
+        "hex": null,
+        "stock": 14
+      }
+    ],
+    "featured": false,
+    "active": true
+  },
+  {
+    "slug": "morning-milk-cleanser",
+    "name": "Morning Milk Cleanser",
+    "brand": "MÉLORA Beauty",
+    "category": "skin",
+    "kind": "Cleanser",
+    "size": "120 ml",
+    "finish": "Milky",
+    "description": "A low-foam option for a short morning routine. Massage gently and rinse with water.",
+    "priceCentavos": 41500,
+    "images": [
+      "/images/products/p20.jpg",
+      "/images/showcase/water.jpg"
+    ],
+    "alt": "Pale skincare bottle surrounded by bubbles",
+    "variants": [
+      {
+        "sku": "MB20-01",
+        "label": "Classic",
+        "hex": null,
+        "stock": 15
+      }
+    ],
+    "featured": false,
+    "active": true
+  },
+  {
+    "slug": "daylight-sun-veil",
+    "name": "Daylight Sun Veil",
+    "brand": "MÉLORA Beauty",
+    "category": "skin",
+    "kind": "Sunscreen",
+    "size": "50 ml",
+    "finish": "Lotion",
+    "description": "Explore a light lotion texture in the daytime collection. This fictional item has no verified sun protection rating.",
+    "priceCentavos": 62500,
+    "images": [
+      "/images/products/p21.jpg",
+      "/images/showcase/water.jpg"
+    ],
+    "alt": "Skincare tube against a pink background",
+    "variants": [
+      {
+        "sku": "MB21-01",
+        "label": "Classic",
+        "hex": null,
+        "stock": 16
+      }
+    ],
+    "featured": false,
+    "active": true
+  },
+  {
+    "slug": "pearl-drop-serum",
+    "name": "Pearl Drop Serum",
+    "brand": "MÉLORA Beauty",
+    "category": "skin",
+    "kind": "Serum",
+    "size": "30 ml",
+    "finish": "Fluid",
+    "description": "A fluid layer for pairing with a cream. Press a few drops onto the cheeks before moisturizer.",
+    "priceCentavos": 56500,
+    "images": [
+      "/images/products/p22.jpg",
+      "/images/showcase/water.jpg"
+    ],
+    "alt": "Clear glass serum bottle with dropper",
+    "variants": [
+      {
+        "sku": "MB22-01",
+        "label": "Classic",
+        "hex": null,
+        "stock": 17
+      }
+    ],
+    "featured": true,
+    "active": true
+  },
+  {
+    "slug": "silk-fan-brush",
+    "name": "Silk Fan Brush",
+    "brand": "MÉLORA Beauty",
+    "category": "tools",
+    "kind": "Makeup brush",
+    "size": "1 piece",
+    "finish": "Soft bristles",
+    "description": "Use the rounded tip to sweep powder along the cheek. Wash gently and lay flat to dry.",
+    "priceCentavos": 29500,
+    "images": [
+      "/images/products/p23.jpg",
+      "/images/showcase/blend.jpg"
+    ],
+    "alt": "Makeup brush on a light background",
+    "variants": [
+      {
+        "sku": "MB23-01",
+        "label": "Rose gold",
+        "hex": "#b98265",
+        "stock": 18
+      }
+    ],
+    "featured": false,
+    "active": true
+  },
+  {
+    "slug": "petal-blender",
+    "name": "Petal Blender",
+    "brand": "MÉLORA Beauty",
+    "category": "tools",
+    "kind": "Makeup sponge",
+    "size": "1 piece",
+    "finish": "Soft sponge",
+    "description": "Use the rounded side to press in base color and the pointed tip to reach small corners.",
+    "priceCentavos": 19500,
+    "images": [
+      "/images/products/p24.jpg",
+      "/images/showcase/blend.jpg"
+    ],
+    "alt": "Teardrop makeup sponge",
+    "variants": [
+      {
+        "sku": "MB24-01",
+        "label": "Rose",
+        "hex": "#d69e93",
+        "stock": 19
+      },
+      {
+        "sku": "MB24-02",
+        "label": "Sage",
+        "hex": "#929975",
+        "stock": 3
+      }
+    ],
+    "featured": true,
+    "active": true
+  }
+]
+
+
+===== FILE server/seeds/vouchers.json =====
+
+[
+  {
+    "code": "GLOW10",
+    "kind": "percent",
+    "value": 10,
+    "minCentavos": 100000,
+    "capCentavos": 20000,
+    "active": true
+  },
+  {
+    "code": "PETAL50",
+    "kind": "fixed",
+    "value": 5000,
+    "minCentavos": 50000,
+    "capCentavos": 5000,
+    "active": true
+  }
+]

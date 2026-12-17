@@ -1,0 +1,70 @@
+@keyframes heartPulse {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.12);
+  }
+}
+
+.footer-heart {
+  display: inline-block;
+  color: var(--rose);
+  font-size: 1.1em;
+  line-height: 1;
+  animation: heartPulse 2.2s ease-in-out 2;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInLeft {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+.animate-fade {
+  animation: fadeIn var(--dur-fade) var(--ease-ui);
+}
+
+.animate-drawer-right {
+  animation: slideInRight var(--dur-drawer) var(--ease-ui);
+}
+
+.animate-drawer-left {
+  animation: slideInLeft var(--dur-drawer) var(--ease-ui);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

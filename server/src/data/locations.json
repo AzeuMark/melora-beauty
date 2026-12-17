@@ -1,0 +1,90 @@
+{
+  "note": "Practice Philippine location presets for classroom demo. Select 'Other' at any level for manual entry.",
+  "allowManual": true,
+  "regions": [
+    {
+      "name": "Region X",
+      "provinces": [
+        {
+          "name": "Misamis Oriental",
+          "cities": [
+            {
+              "name": "Manticao",
+              "barangays": ["Poblacion", "Punta Silum", "Tuod", "Cabalantian", "Camanga"]
+            },
+            {
+              "name": "Naawan",
+              "barangays": ["Poblacion", "Linangkayan", "Maputi", "Lubilan", "Tagbalogo"]
+            },
+            {
+              "name": "Cagayan de Oro City",
+              "barangays": ["Carmen", "Divisoria", "Lapasan", "Nazareth", "Macasandig"]
+            },
+            {
+              "name": "El Salvador City",
+              "barangays": ["Poblacion", "Molugan", "Amorós", "Sinaloc"]
+            }
+          ]
+        },
+        {
+          "name": "Lanao del Norte",
+          "cities": [
+            {
+              "name": "Iligan City",
+              "barangays": ["Poblacion", "Tibanga", "Palao", "San Miguel", "Villaverde"]
+            }
+          ]
+        },
+        {
+          "name": "Bukidnon",
+          "cities": [
+            {
+              "name": "Malaybalay City",
+              "barangays": ["Barangay 1", "Casisang", "Sumpong", "Kalasungay"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NCR",
+      "provinces": [
+        {
+          "name": null,
+          "cities": [
+            {
+              "name": "Quezon City",
+              "barangays": ["Diliman", "Kamuning", "Loyola Heights", "Tandang Sora"]
+            },
+            {
+              "name": "Makati City",
+              "barangays": ["Bel-Air", "Poblacion", "San Lorenzo", "Legaspi Village"]
+            },
+            {
+              "name": "City of Manila",
+              "barangays": ["Ermita", "Malate", "Sampaloc", "Intramuros"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Region VII",
+      "provinces": [
+        {
+          "name": "Cebu",
+          "cities": [
+            {
+              "name": "Cebu City",
+              "barangays": ["Lahug", "Banilad", "Guadalupe", "Mabolo"]
+            },
+            {
+              "name": "Mandaue City",
+              "barangays": ["Banilad", "Centro", "Subangdaku", "Tipolo"]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

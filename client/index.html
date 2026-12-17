@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#FAF7F2" />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#161010" />
+    <meta
+      name="description"
+      content="MÉLORA Beauty — Your Beauty, Softly Elevated. Effortless everyday color, luminous finishes, and thoughtful skincare essentials."
+    />
+
+    <!-- Brand Icons & Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/brand/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="512x512" href="/images/brand/melora-icon.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/images/brand/apple-touch-icon.png" />
+
+    <!-- Open Graph / Social Metadata -->
+    <meta property="og:site_name" content="MÉLORA Beauty" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="MÉLORA Beauty • Your Beauty, Softly Elevated." />
+    <meta
+      property="og:description"
+      content="Effortless everyday color, luminous finishes, and thoughtful skincare essentials."
+    />
+    <meta property="og:image" content="/images/brand/melora-og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="MÉLORA Beauty wordmark" />
+
+    <!-- Twitter / X Metadata -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="MÉLORA Beauty • Your Beauty, Softly Elevated." />
+    <meta
+      name="twitter:description"
+      content="Effortless everyday color, luminous finishes, and thoughtful skincare essentials."
+    />
+    <meta name="twitter:image" content="/images/brand/melora-og.png" />
+
+    <title>MÉLORA Beauty • Your Beauty, Softly Elevated.</title>
+  </head>
+  <body>
+    <script>
+      try {
+        var raw = localStorage.getItem('melora-theme-v1');
+        var parsed = raw ? JSON.parse(raw) : null;
+        var t = parsed && parsed.state && parsed.state.theme === 'dark' ? 'dark' : 'light';
+        document.documentElement.setAttribute('data-theme', t);
+        document.documentElement.style.colorScheme = t;
+      } catch (e) {}
+    </script>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
